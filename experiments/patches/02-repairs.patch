@@ -1,0 +1,173 @@
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent-llm/packages/agent-core/src/orchestrator.ts stem-agent-repaired/packages/agent-core/src/orchestrator.ts
+--- stem-agent-llm/packages/agent-core/src/orchestrator.ts	2026-11-16 16:03:52
++++ stem-agent-repaired/packages/agent-core/src/orchestrator.ts	2026-11-16 16:59:32
+@@ -177,7 +177,7 @@
+       const adaptedBehavior = this.adapt(perception, callerProfile);
+ 
+       // Phase 3: Skill check — try to short-circuit via acquired skills
+-      const matchedSkills = await this.skillManager.matchSkills(perception);
++      const matchedSkills = await this.skillManager.matchSkills(perception, String(message.content ?? ""));
+       let usedSkillId: string | undefined;
+ 
+       let reasoningResult;
+@@ -322,7 +322,7 @@
+       const adaptedBehavior = this.adapt(perception, callerProfile);
+ 
+       // Phase 3: Skill check
+-      const matchedSkills = await this.skillManager.matchSkills(perception);
++      const matchedSkills = await this.skillManager.matchSkills(perception, String(message.content ?? ""));
+       let usedSkillId: string | undefined;
+       let reasoningResult;
+       let plan;
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent-llm/packages/agent-core/src/skills/skill-manager.ts stem-agent-repaired/packages/agent-core/src/skills/skill-manager.ts
+--- stem-agent-llm/packages/agent-core/src/skills/skill-manager.ts	2026-11-16 16:02:12
++++ stem-agent-repaired/packages/agent-core/src/skills/skill-manager.ts	2026-11-16 16:59:32
+@@ -60,9 +60,11 @@
+     }
+   }
+ 
+-  async match(intent: string, domain?: string, entityTypes?: string[]): Promise<Skill[]> {
++  async match(intent: string, domain?: string, entityTypes?: string[], text?: string): Promise<Skill[]> {
+     const matches: Array<{ skill: Skill; score: number }> = [];
+-    const intentLower = intent.toLowerCase();
++    // Trigger patterns are keywords of the request ("incident", "portfolio"), so they are tested against
++    // the message text as well as against the intent label.
++    const intentLower = `${intent} ${text ?? ""}`.toLowerCase();
+     const domainLower = domain?.toLowerCase();
+ 
+     for (const skill of this.skills.values()) {
+@@ -76,7 +78,7 @@
+           break;
+         }
+         try {
+-          if (new RegExp(pattern, "i").test(intent)) {
++          if (new RegExp(pattern, "i").test(intentLower)) {
+             score += 3;
+             break;
+           }
+@@ -103,9 +105,12 @@
+         score += overlap.length;
+       }
+ 
+-      // Maturity bonus
+-      if (skill.maturity === "mature") score += 2;
+-      else if (skill.maturity === "committed") score += 1;
++      // Maturity bonus: ranks the skills that matched on intent, domain or entity type.
++      // (Before this change the bonus alone made a committed or mature skill match every request.)
++      if (score > 0) {
++        if (skill.maturity === "mature") score += 2;
++        else if (skill.maturity === "committed") score += 1;
++      }
+ 
+       if (score > 0) {
+         matches.push({ skill, score });
+@@ -245,12 +250,13 @@
+    * Find skills that match the current perception.
+    * Returns skills sorted by relevance. Empty array = no match.
+    */
+-  async matchSkills(perception: PerceptionResult): Promise<Skill[]> {
++  async matchSkills(perception: PerceptionResult, text?: string): Promise<Skill[]> {
+     const entityTypes = perception.entities.map((e) => e.type);
+     return this.registry.match(
+       perception.intent,
+       perception.domain,
+       entityTypes,
++      text,
+     );
+   }
+ 
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent-llm/packages/caller-layer/src/agents/a2a-client.ts stem-agent-repaired/packages/caller-layer/src/agents/a2a-client.ts
+--- stem-agent-llm/packages/caller-layer/src/agents/a2a-client.ts	2026-11-16 16:02:11
++++ stem-agent-repaired/packages/caller-layer/src/agents/a2a-client.ts	2026-11-16 16:57:56
+@@ -52,6 +52,8 @@
+   backoffMs?: number;
+   /** Injected logger. */
+   logger?: Logger;
++  /** Default time limit for one task, used by AgentProxy (ms). */
++  timeoutMs?: number;
+ }
+ 
+ /** JSON-RPC 2.0 error object. */
+@@ -104,7 +106,7 @@
+ 
+   // ---- JSON-RPC helpers ---------------------------------------------------
+ 
+-  private async rpc<T>(method: string, params: unknown): Promise<T> {
++  private async rpc<T>(method: string, params: unknown, signal?: AbortSignal): Promise<T> {
+     const id = randomUUID();
+     const body = {
+       jsonrpc: "2.0",
+@@ -121,6 +123,7 @@
+           method: "POST",
+           headers: this.headers,
+           body: JSON.stringify(body),
++          signal,
+         });
+ 
+         if (!res.ok) {
+@@ -137,6 +140,12 @@
+       } catch (err) {
+         lastError = err instanceof Error ? err : new Error(String(err));
+ 
++        // A call that ran out of time, and an error that the remote agent returned on purpose,
++        // would fail again: only transport errors and HTTP error statuses are retried.
++        if (signal?.aborted || err instanceof A2AError) {
++          throw lastError;
++        }
++
+         if (attempt < this.maxRetries) {
+           const delay = this.backoffMs * 2 ** attempt;
+           this.log.warn(
+@@ -178,8 +187,9 @@
+    */
+   async sendTask(
+     message: Partial<AgentMessage> & { content: unknown },
++    signal?: AbortSignal,
+   ): Promise<AgentResponse> {
+-    return this.rpc<AgentResponse>("tasks/send", { message });
++    return this.rpc<AgentResponse>("tasks/send", { message }, signal);
+   }
+ 
+   /**
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent-llm/packages/caller-layer/src/agents/agent-proxy.ts stem-agent-repaired/packages/caller-layer/src/agents/agent-proxy.ts
+--- stem-agent-llm/packages/caller-layer/src/agents/agent-proxy.ts	2026-11-16 16:02:11
++++ stem-agent-repaired/packages/caller-layer/src/agents/agent-proxy.ts	2026-11-16 16:57:56
+@@ -15,8 +15,10 @@
+   private readonly log: Logger;
+   private card: A2AAgentCard | null = null;
+   private capabilities: string[] = [];
++  private readonly timeoutMs: number;
+ 
+   constructor(opts: A2AClientOptions) {
++    this.timeoutMs = opts.timeoutMs ?? 30_000;
+     this.client = new A2AClient(opts);
+     this.log = opts.logger ?? createLogger("agent-proxy");
+   }
+@@ -40,13 +42,13 @@
+   async sendTask(
+     content: string,
+     metadata?: Record<string, unknown>,
+-    timeoutMs = 30_000,
++    timeoutMs = this.timeoutMs,
+   ): Promise<AgentResponse> {
+     const controller = new AbortController();
+     const timer = setTimeout(() => controller.abort(), timeoutMs);
+ 
+     try {
+-      return await this.client.sendTask({ content, metadata });
++      return await this.client.sendTask({ content, metadata }, controller.signal);
+     } finally {
+       clearTimeout(timer);
+     }
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo stem-agent-llm/shared/src/types/skill.ts stem-agent-repaired/shared/src/types/skill.ts
+--- stem-agent-llm/shared/src/types/skill.ts	2026-11-16 16:02:11
++++ stem-agent-repaired/shared/src/types/skill.ts	2026-11-16 16:59:32
+@@ -75,7 +75,7 @@
+   deregister(skillId: string): Promise<void>;
+ 
+   /** Find skills matching a perception context. */
+-  match(intent: string, domain?: string, entityTypes?: string[]): Promise<Skill[]>;
++  match(intent: string, domain?: string, entityTypes?: string[], text?: string): Promise<Skill[]>;
+ 
+   /** Get a skill by ID. */
+   get(skillId: string): Promise<Skill | null>;

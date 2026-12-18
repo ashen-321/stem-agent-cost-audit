@@ -1,0 +1,8 @@
+{
+ "_source": "AWS Price List bulk files for us-east-1 (AmazonBedrock, publication 2026-11-11; AmazonBedrockFoundationModels, publication 2026-11-09). USD per 1M tokens, on-demand, global inference profile where one exists. Cache reads are billed at the input rate here, which is an upper bound.",
+ "global.anthropic.claude-sonnet-5-5": {"input": 2.0, "output": 10.0, "vendor": "Anthropic", "name": "Claude Sonnet 5.5"},
+ "global.anthropic.claude-haiku-5-5": {"input": 0.1, "output": 0.5, "vendor": "Anthropic", "name": "Claude Haiku 5.5"},
+ "global.openai.gpt-6.1-sol": {"input": 2.0, "output": 10.0, "vendor": "OpenAI", "name": "GPT-6.1 Sol"},
+ "global.openai.gpt-6.1-terra": {"input": 1.0, "output": 5.0, "vendor": "OpenAI", "name": "GPT-6.1 Terra"},
+ "moonshotai.kimi-k2.5": {"input": 0.6, "output": 3.0, "vendor": "Moonshot", "name": "Kimi K2.5"}
+}

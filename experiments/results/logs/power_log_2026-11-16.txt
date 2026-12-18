@@ -1,0 +1,22 @@
+# Excerpt of 'pmset -g log' on the computer that ran the experiments, 2026-11-16 15:00-23:59 local time (PST): sleep and wake events.
+# The idle sleep at 17:11:42 interrupted the first starter-skill run with the healthcare persona (three requests in flight were lost).
+# The sleeps between 19:16 and 20:56 overlapped results/fault/fault_default_limit.jsonl, which is therefore not used; its replacement,
+# results/fault/fault_limit30.jsonl, and the completion of results/probe/perception_prompt.jsonl were run under 'caffeinate -is'.
+2026-11-16 17:11:42 -0800 Sleep               	Entering Sleep state due to 'Idle Sleep':TCPKeepAlive=active Using AC (Charge:80%) 953 secs  
+2026-11-16 17:27:35 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:80%)           
+2026-11-16 19:16:34 -0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:80%) 974 secs  
+2026-11-16 19:32:48 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/SleepService Using AC (Charge:80%) 70 secs   
+2026-11-16 19:33:58 -0800 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using AC (Charge:80%) 986 secs  
+2026-11-16 19:50:24 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/SleepService Using AC (Charge:80%) 180 secs  
+2026-11-16 19:53:24 -0800 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using AC (Charge:80%) 629 secs  
+2026-11-16 20:03:53 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:80%) 45 secs   
+2026-11-16 20:04:38 -0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:80%) 900 secs  
+2026-11-16 20:19:38 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/SleepService Using AC (Charge:80%) 181 secs  
+2026-11-16 20:22:39 -0800 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using AC (Charge:80%) 902 secs  
+2026-11-16 20:37:41 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/SleepService Using AC (Charge:80%) 45 secs   
+2026-11-16 20:38:26 -0800 Sleep               	Entering Sleep state due to 'Sleep Service Back to Sleep':TCPKeepAlive=active Using AC (Charge:80%) 52 secs   
+2026-11-16 20:39:18 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to smc.sysState.Wake(0x70070000) wifibt SMC.OutboxNotEmpty/ Using AC (Charge:80%) 90 secs   
+2026-11-16 20:40:48 -0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:80%) 903 secs  
+2026-11-16 20:55:51 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:80%) 69 secs   
+2026-11-16 20:57:00 -0800 Sleep               	Entering Sleep state due to 'Maintenance Sleep':TCPKeepAlive=active Using AC (Charge:80%) 474 secs  
+2026-11-16 21:04:54 -0800 DarkWake            	DarkWake from Deep Idle [CDNPB] : due to NUB.SPMI0Sw3IRQ nub-spmi0.0x02 rtc/Maintenance Using AC (Charge:80%)           

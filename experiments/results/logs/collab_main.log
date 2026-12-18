@@ -1,0 +1,96 @@
+84 agents on ports 18300-18383
+[R2] 20/320  1.0 min
+[R1] 20/320  1.5 min
+[R2] 40/320  1.7 min
+[R4] 20/320  1.7 min
+[R3] 20/320  1.9 min
+[R2] 60/320  2.2 min
+[R3x] 20/320  2.7 min
+[R2] 80/320  2.8 min
+[R4] 40/320  2.9 min
+[R1] 40/320  3.0 min
+[R2] 100/320  3.4 min
+[R3] 40/320  3.4 min
+[R4] 60/320  3.6 min
+[R2] 120/320  4.0 min
+[R1] 60/320  4.1 min
+[R4] 80/320  4.5 min
+[R2] 140/320  4.6 min
+[R3] 60/320  4.8 min
+[R3x] 40/320  5.2 min
+[R1] 80/320  5.2 min
+[R2] 160/320  5.3 min
+[R4] 100/320  5.3 min
+[R2] 180/320  5.9 min
+[R4] 120/320  6.2 min
+[R3] 80/320  6.2 min
+[R1] 100/320  6.7 min
+[R4] 140/320  7.3 min
+[R3x] 60/320  7.5 min
+[R2] 200/320  7.5 min
+[R4] 160/320  8.1 min
+[R3] 100/320  8.1 min
+[R2] 220/320  8.2 min
+[R1] 120/320  8.2 min
+[R2] 240/320  8.8 min
+[R4] 180/320  8.8 min
+[R3] 120/320  9.3 min
+[R2] 260/320  9.3 min
+[R1] 140/320  9.4 min
+[R3x] 80/320  9.5 min
+[R4] 200/320  9.5 min
+[R2] 280/320  9.8 min
+[R2] 300/320  10.3 min
+[R4] 220/320  10.4 min
+[R3] 140/320  10.7 min
+[R1] 160/320  10.9 min
+[R2] 320/320  10.9 min
+[R4] 240/320  11.2 min
+[R3x] 100/320  11.6 min
+[R4] 260/320  11.9 min
+[R3] 160/320  12.1 min
+[R1] 180/320  12.2 min
+[R4] 280/320  12.6 min
+[R3] 180/320  13.3 min
+[R4] 300/320  13.3 min
+[R1] 200/320  13.5 min
+[R3x] 120/320  13.9 min
+[R4] 320/320  14.0 min
+[R3] 200/320  14.8 min
+[R1] 220/320  15.0 min
+[R3x] 140/320  15.9 min
+[R3] 220/320  16.1 min
+[R1] 240/320  16.3 min
+[R3] 240/320  17.4 min
+[R1] 260/320  17.9 min
+[R3x] 160/320  18.2 min
+[R3] 260/320  18.6 min
+[R1] 280/320  19.1 min
+[R3] 280/320  19.9 min
+[R3x] 180/320  20.4 min
+[R1] 300/320  20.5 min
+[R3] 300/320  21.1 min
+[R1] 320/320  21.9 min
+[R3] 320/320  22.5 min
+[R3x] 200/320  22.6 min
+[R3x] 220/320  24.8 min
+[R3x] 240/320  27.0 min
+[R3x] 260/320  29.3 min
+[R3x] 280/320  31.3 min
+[R3x] 300/320  33.3 min
+[R3x] 320/320  35.7 min
+R1:claude              calls   1012  errors 0  $2.059
+R1:gpt                 calls    988  errors 0  $1.492
+R1:kimi                calls   1143  errors 0  $1.904
+R2:claude-a            calls   1014  errors 0  $2.055
+R2:claude-b            calls   1020  errors 0  $2.084
+R2:claude-c            calls   1018  errors 0  $2.091
+R3:solver              calls   1020  errors 0  $2.095
+R3:reviewer            calls   1133  errors 0  $4.674
+R3x:solver             calls   1143  errors 0  $1.881
+R3x:reviewer           calls   1135  errors 0  $5.199
+R4:persona-legal       calls    245  errors 0  $0.747
+R4:persona-healthcare  calls    324  errors 0  $1.243
+R4:persona-finance     calls    325  errors 0  $1.190
+R4:persona-ai-research calls    325  errors 0  $1.278
+list cost of this invocation: $29.99; wall 35.7 min

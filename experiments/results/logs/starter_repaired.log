@@ -1,0 +1,5 @@
+repaired finance: 80 requests, skills market_analysis(committed), compliance_check(committed), portfolio_risk_report(committed); calls 117, $0.168
+repaired healthcare: 80 requests, skills phi_redaction_precheck(committed), literature_lookup(progenitor), drug_interaction_check(progenitor); calls 250, $0.893
+repaired legal: 80 requests, skills clause_extraction(progenitor), risk_flagging(progenitor), obligation_summary(progenitor); calls 243, $0.693
+repaired ai-research: 80 requests, skills none; calls 323, $1.228
+repaired sre: 80 requests, skills incident_triage(committed), service_health_check(mature), safe_restart(committed); calls 225, $0.384

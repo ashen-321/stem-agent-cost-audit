@@ -1,0 +1,7 @@
+# Created by experiments/setup_copies.sh
+experiments/stem-agent/
+experiments/stem-agent-llm/
+experiments/stem-agent-repaired/
+node_modules/
+__pycache__/
+.DS_Store

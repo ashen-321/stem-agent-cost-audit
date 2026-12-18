@@ -1,0 +1,504 @@
+
+> stem-agent@0.1.1 test
+> npm run test --workspaces
+
+
+> @stem-agent/shared@0.1.1 test
+> echo 'shared: types-only package, no tests'
+
+shared: types-only package, no tests
+
+> @stem-agent/mcp-integration@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/mcp-integration
+
+{"level":30,"time":1794877180446,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180447,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180448,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180446,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180447,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180445,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180446,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180447,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180449,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180449,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180447,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180448,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180447,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180448,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180449,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180446,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180447,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180447,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180448,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180449,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180449,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180449,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180450,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180450,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180450,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180450,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","command":"test-cmd","msg":"stdio transport connected"}
+{"level":30,"time":1794877180450,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180450,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180450,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180450,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180447,"pid":63675,"hostname":"6c7e67c25451","name":"stdio-transport","msg":"stdio transport disconnected"}
+{"level":30,"time":1794877180451,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180451,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180451,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180451,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+ ✓ src/__tests__/transport/stdio-transport.test.ts (7 tests) 7ms
+{"level":30,"time":1794877180451,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180452,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180452,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180450,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","server":"fs","msg":"dynamically connected MCP server"}
+{"level":30,"time":1794877180451,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","msg":"all MCP servers shut down"}
+{"level":40,"time":1794877180452,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","server":"db","msg":"server already registered, skipping"}
+{"level":40,"time":1794877180452,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","server":"api","msg":"server already registered, skipping"}
+{"level":30,"time":1794877180452,"pid":63673,"hostname":"6c7e67c25451","name":"mcp-manager","count":2,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794877180451,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"starting MCP server"}
+{"level":30,"time":1794877180451,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"starting MCP server"}
+{"level":30,"time":1794877180451,"pid":63676,"hostname":"6c7e67c25451","name":"mcp-server:test-db","server":"test-db","msg":"stopped MCP server"}
+{"level":30,"time":1794877180451,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63678,"hostname":"6c7e67c25451","name":"mcp-server:test-tools","server":"test-tools","msg":"starting MCP server"}
+{"level":30,"time":1794877180451,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180453,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180453,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180453,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180454,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+{"level":30,"time":1794877180452,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"stopped MCP server"}
+{"level":30,"time":1794877180452,"pid":63677,"hostname":"6c7e67c25451","name":"mcp-server:test-custom","server":"test-custom","msg":"stopped MCP server"}
+{"level":30,"time":1794877180454,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+ ✓ src/__tests__/servers/tool-server.test.ts (6 tests) 8ms
+ ✓ src/__tests__/servers/database-server.test.ts (11 tests) 8ms
+ ✓ src/__tests__/servers/custom-server.test.ts (7 tests) 9ms
+{"level":30,"time":1794877180455,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"starting MCP server"}
+ ✓ src/__tests__/manager.test.ts (11 tests) 9ms
+{"level":30,"time":1794877180455,"pid":63674,"hostname":"6c7e67c25451","name":"mcp-server:test-fs","server":"test-fs","msg":"stopped MCP server"}
+ ✓ src/__tests__/servers/file-server.test.ts (10 tests) 11ms
+{"level":30,"time":1794877180457,"pid":63672,"hostname":"6c7e67c25451","name":"sse-transport","url":"http://localhost:8080/mcp","msg":"SSE transport connected"}
+{"level":30,"time":1794877180483,"pid":63672,"hostname":"6c7e67c25451","name":"sse-transport","url":"http://localhost:8080/mcp","msg":"SSE transport connected"}
+{"level":30,"time":1794877180484,"pid":63672,"hostname":"6c7e67c25451","name":"sse-transport","url":"http://localhost:8080/mcp","msg":"SSE transport connected"}
+{"level":30,"time":1794877180483,"pid":63672,"hostname":"6c7e67c25451","name":"sse-transport","msg":"SSE transport disconnected"}
+ ✓ src/__tests__/transport/sse-transport.test.ts (5 tests) 91ms
+{"level":30,"time":1794877181458,"pid":63671,"hostname":"6c7e67c25451","name":"mcp-server:test-api","server":"test-api","msg":"starting MCP server"}
+ ✓ src/__tests__/servers/api-server.test.ts (8 tests) 2018ms
+   ✓ APIServer > retries on failure  1002ms
+   ✓ APIServer > returns failure after max retries exceeded  1004ms
+
+ Test Files  8 passed (8)
+      Tests  65 passed (65)
+   Start at  16:59:39
+   Duration  2.59s (transform 545ms, setup 0ms, collect 1.66s, tests 2.16s, environment 1ms, prepare 597ms)
+
+
+> @stem-agent/memory-system@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/memory-system
+
+ ✓ src/__tests__/store-utility.test.ts (6 tests) 2ms
+ ✓ src/__tests__/retrieval-ranker.test.ts (5 tests) 4ms
+{"level":30,"time":1794877183472,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","total":10,"pruned":5,"msg":"episodic memories pruned"}
+{"level":30,"time":1794877183472,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","total":2,"pruned":1,"msg":"episodic memories pruned"}
+{"level":30,"time":1794877183473,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","total":5,"pruned":0,"msg":"episodic memories pruned"}
+{"level":30,"time":1794877183473,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","duplicatesRemoved":1,"msg":"semantic dedup complete"}
+{"level":30,"time":1794877183474,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","duplicatesRemoved":0,"msg":"semantic dedup complete"}
+{"level":30,"time":1794877183474,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","duplicatesRemoved":0,"msg":"semantic dedup complete"}
+{"level":30,"time":1794877183475,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","intervalMs":60000,"msg":"indexer started"}
+{"level":30,"time":1794877183476,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","intervalMs":60000,"msg":"indexer started"}
+{"level":30,"time":1794877183480,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":1,"merged":0,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183481,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":0,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183481,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":1,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183482,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":0,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183482,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":0,"pruned":1,"msg":"consolidation complete"}
+{"level":30,"time":1794877183483,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":1,"merged":0,"pruned":3,"msg":"consolidation complete"}
+{"level":30,"time":1794877183483,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":0,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183483,"pid":63752,"hostname":"6c7e67c25451","name":"consolidation-engine","promoted":0,"merged":0,"pruned":0,"msg":"consolidation complete"}
+{"level":30,"time":1794877183483,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","intervalMs":60000,"msg":"indexer started"}
+{"level":30,"time":1794877183483,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","total":1,"pruned":0,"msg":"episodic memories pruned"}
+{"level":30,"time":1794877183484,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","duplicatesRemoved":0,"msg":"semantic dedup complete"}
+{"level":30,"time":1794877183475,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","msg":"indexer stopped"}
+{"level":30,"time":1794877183476,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","msg":"indexer stopped"}
+{"level":30,"time":1794877183483,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","msg":"indexer stopped"}
+{"level":30,"time":1794877183484,"pid":63749,"hostname":"6c7e67c25451","name":"memory-indexer","duplicatesRemoved":0,"msg":"semantic dedup complete"}
+ ✓ src/__tests__/indexer.test.ts (15 tests) 16ms
+ ✓ src/__tests__/consolidation-engine.test.ts (8 tests) 8ms
+ ✓ src/__tests__/semantic-memory.test.ts (20 tests) 11ms
+{"level":30,"time":1794877183491,"pid":63747,"hostname":"6c7e67c25451","name":"procedural-memory","id":"2dab3002-20c2-47a8-bf0b-705ff5c2362e","name":"deploy-service","successRate":0.1,"msg":"procedure deprecated"}
+{"level":30,"time":1794877183495,"pid":63751,"hostname":"6c7e67c25451","name":"user-context","callerId":"user-1","msg":"caller data deleted (forget-me)"}
+ ✓ src/__tests__/procedural-memory.test.ts (23 tests) 16ms
+ ✓ src/__tests__/user-context.test.ts (20 tests) 26ms
+ ✓ src/__tests__/episodic-memory.test.ts (24 tests) 14ms
+{"level":30,"time":1794877183512,"pid":63748,"hostname":"6c7e67c25451","name":"user-context","callerId":"user-1","msg":"caller data deleted (forget-me)"}
+{"level":30,"time":1794877183513,"pid":63748,"hostname":"6c7e67c25451","name":"memory-manager","callerId":"user-1","msg":"all caller data forgotten"}
+{"level":30,"time":1794877183513,"pid":63748,"hostname":"6c7e67c25451","name":"memory-indexer","intervalMs":60000,"msg":"indexer started"}
+{"level":30,"time":1794877183514,"pid":63748,"hostname":"6c7e67c25451","name":"memory-manager","msg":"memory manager shut down"}
+{"level":30,"time":1794877183514,"pid":63748,"hostname":"6c7e67c25451","name":"memory-manager","msg":"memory manager shut down"}
+{"level":30,"time":1794877183514,"pid":63748,"hostname":"6c7e67c25451","name":"memory-indexer","msg":"indexer stopped"}
+ ✓ src/__tests__/manager.test.ts (14 tests) 17ms
+ ✓ src/__tests__/utility-tracker.test.ts (7 tests) 2ms
+ ✓ src/__tests__/cosine.test.ts (11 tests) 3ms
+
+ Test Files  11 passed (11)
+      Tests  153 passed (153)
+   Start at  16:59:42
+   Duration  746ms (transform 362ms, setup 0ms, collect 1.68s, tests 119ms, environment 1ms, prepare 988ms)
+
+
+> @stem-agent/agent-core@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/agent-core
+
+ ✓ src/__tests__/strategy-selector.test.ts (7 tests) 2ms
+{"level":30,"time":1794877184659,"pid":63823,"hostname":"6c7e67c25451","name":"skill-registry","id":"4672ffa7-cbb8-416d-8d41-bf129689bbdc","name":"test-skill","msg":"skill deregistered"}
+{"level":30,"time":1794877184660,"pid":63823,"hostname":"6c7e67c25451","name":"skill-registry","id":"85761990-2d34-440c-bfb8-2a4a34518828","name":"test-skill","from":"progenitor","to":"committed","msg":"skill maturity advanced"}
+{"level":30,"time":1794877184661,"pid":63823,"hostname":"6c7e67c25451","name":"skill-registry","id":"1c1ffd0a-7fe0-4910-9425-1f33b82b138a","name":"test-skill","successRate":0.225,"msg":"skill apoptosis (removed due to low success)"}
+{"level":30,"time":1794877184662,"pid":63823,"hostname":"6c7e67c25451","name":"skill-manager","name":"my-plugin","msg":"plugin skill registered"}
+{"level":30,"time":1794877184663,"pid":63823,"hostname":"6c7e67c25451","name":"skill-registry","id":"ac200dab-da01-4466-adf1-b05a064b3997","name":"my-plugin","msg":"skill deregistered"}
+{"level":40,"time":1794877184662,"pid":63822,"hostname":"6c7e67c25451","name":"execution-engine","consecutiveFailures":2,"msg":"Circuit breaker tripped — aborting remaining steps"}
+{"level":30,"time":1794877184664,"pid":63823,"hostname":"6c7e67c25451","name":"skill-manager","name":"auto_search_search","intentPatterns":["search","weather","lookup"],"msg":"skill crystallized from episode patterns"}
+ ✓ src/__tests__/reasoning-engine.test.ts (7 tests) 6ms
+{"level":30,"time":1794877184665,"pid":63823,"hostname":"6c7e67c25451","name":"skill-manager","name":"auto_search_search","intentPatterns":["search","weather","lookup"],"msg":"skill crystallized from episode patterns"}
+{"level":30,"time":1794877184664,"pid":63824,"hostname":"6c7e67c25451","name":"planning-engine","failedStepId":1,"error":"Tool failed","msg":"Re-planning after step failure"}
+ ✓ src/__tests__/skill-manager.test.ts (16 tests) 12ms
+{"level":30,"time":1794877184666,"pid":63824,"hostname":"6c7e67c25451","name":"planning-engine","failedStepId":1,"error":"Failed","msg":"Re-planning after step failure"}
+ ✓ src/__tests__/planning-engine.test.ts (9 tests) 10ms
+{"level":40,"time":1794877184667,"pid":63825,"hostname":"6c7e67c25451","name":"perception-engine","err":{"type":"Error","message":"DB down","stack":"Error: DB down\n    at Object.recall (/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/agent-core/src/__tests__/perception-engine.test.ts:125:37)\n    at PerceptionEngine.perceive (/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/agent-core/src/perception/perception-engine.ts:123:42)\n    at /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/agent-core/src/__tests__/perception-engine.test.ts:128:32\n    at file:///Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/node_modules/@vitest/runner/dist/chunk-hooks.js:155:11\n    at file:///Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/node_modules/@vitest/runner/dist/chunk-hooks.js:752:26\n    at file:///Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/node_modules/@vitest/runner/dist/chunk-hooks.js:1897:20\n    at new Promise (<anonymous>)\n    at runWithTimeout (file:///Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/node_modules/@vitest/runner/dist/chunk-hooks.js:1863:10)\n    at runTest (file:///Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/node_modules/@vitest/runner/dist/chunk-hooks.js:1574:12)\n    at processTicksAndRejections (node:internal/process/task_queues:105:5)"},"msg":"Memory recall failed during perception"}
+ ✓ src/__tests__/perception-engine.test.ts (19 tests) 13ms
+ ✓ src/__tests__/execution-engine.test.ts (10 tests) 22ms
+{"level":30,"time":1794877184861,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184863,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Shutting down StemAgent"}
+{"level":30,"time":1794877184864,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184866,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184868,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-err","msg":"Processing message"}
+{"level":30,"time":1794877184869,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184861,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":1,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184863,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"StemAgent shut down"}
+{"level":30,"time":1794877184864,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184864,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-1","msg":"Processing message"}
+{"level":30,"time":1794877184866,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184866,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-2","msg":"Processing message"}
+{"level":30,"time":1794877184869,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184869,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-ep","msg":"Processing message"}
+{"level":30,"time":1794877184880,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184881,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184882,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184882,"pid":63820,"hostname":"6c7e67c25451","name":"skill-manager","name":"greet","msg":"plugin skill registered"}
+{"level":30,"time":1794877184883,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184883,"pid":63820,"hostname":"6c7e67c25451","name":"skill-manager","name":"immature","msg":"plugin skill registered"}
+{"level":30,"time":1794877184884,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184885,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184886,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184889,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184890,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794877184880,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184882,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184882,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-skill","msg":"Processing message"}
+{"level":30,"time":1794877184882,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"greet","maturity":"committed","msg":"Using acquired skill"}
+{"level":30,"time":1794877184881,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184883,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184883,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-progenitor","msg":"Processing message"}
+{"level":30,"time":1794877184884,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184884,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-strategy","msg":"Processing message"}
+{"level":30,"time":1794877184885,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":3,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184885,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-scope","msg":"Processing message"}
+{"level":30,"time":1794877184886,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184886,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-refuse","msg":"Processing message"}
+{"level":30,"time":1794877184886,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","persona":"TestAgent","topic":"insider trading","msg":"Refusing: forbidden topic"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-intent","msg":"Processing message"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","persona":"TestAgent","intent":"conversation","msg":"Refusing: intent not in allowedIntents"}
+{"level":30,"time":1794877184887,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184888,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-behavior","msg":"Processing message"}
+{"level":30,"time":1794877184890,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184890,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-highconf","msg":"Processing message"}
+{"level":30,"time":1794877184889,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":2,"msg":"StemAgent initialized"}
+{"level":30,"time":1794877184889,"pid":63820,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"task-lowconf","msg":"Processing message"}
+ ✓ src/__tests__/orchestrator.test.ts (17 tests) 32ms
+ ✓ src/__tests__/converse-client.test.ts (6 tests) 584ms
+   ✓ BedrockConverseLLMClient > retries a throttled call and gives up on other errors  581ms
+
+ Test Files  8 passed (8)
+      Tests  91 passed (91)
+   Start at  16:59:44
+   Duration  953ms (transform 535ms, setup 0ms, collect 1.51s, tests 680ms, environment 1ms, prepare 744ms)
+
+
+> @stem-agent/standard-interface@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/standard-interface
+
+ ✓ src/__tests__/auth-middleware.test.ts (7 tests) 33ms
+ ✓ src/__tests__/a2a-handler.test.ts (7 tests) 42ms
+ ✓ src/__tests__/a2ui-handler.test.ts (14 tests) 52ms
+ ✓ src/__tests__/ucp-handler.test.ts (9 tests) 67ms
+ ✓ src/__tests__/ag-ui-handler.test.ts (13 tests) 68ms
+ ✓ src/__tests__/ws-handler.test.ts (7 tests) 46ms
+ ✓ src/__tests__/rest-router.test.ts (11 tests) 77ms
+ ✓ src/__tests__/ap2-handler.test.ts (14 tests) 106ms
+ ✓ src/__tests__/authorize.test.ts (5 tests) 29ms
+ ✓ src/__tests__/adapters.test.ts (10 tests) 3ms
+ ✓ src/__tests__/rate-limit.test.ts (2 tests) 35ms
+ ✓ src/__tests__/gateway.test.ts (8 tests) 73ms
+ ✓ src/__tests__/security-headers.test.ts (3 tests) 18ms
+ ✓ src/__tests__/audit-log.test.ts (3 tests) 20ms
+
+ Test Files  14 passed (14)
+      Tests  113 passed (113)
+   Start at  16:59:45
+   Duration  1.38s (transform 621ms, setup 0ms, collect 5.20s, tests 669ms, environment 3ms, prepare 1.19s)
+
+
+> @stem-agent/caller-layer@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/caller-layer
+
+{"level":30,"time":1794877187653,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187655,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187655,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187656,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187656,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187657,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187657,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187657,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":40,"time":1794877187663,"pid":63967,"hostname":"6c7e67c25451","name":"a2a-client","attempt":0,"delay":10,"error":"ECONNREFUSED","msg":"retrying A2A call"}
+ ✓ src/__tests__/cli.test.ts (12 tests) 14ms
+{"level":30,"time":1794877187666,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","endpoint":"http://a1:8000","msg":"agent registered"}
+{"level":30,"time":1794877187668,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187668,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187654,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a2","endpoint":"http://a2:8000","msg":"agent registered"}
+{"level":30,"time":1794877187654,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187655,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","msg":"agent unregistered"}
+{"level":30,"time":1794877187655,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187656,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a2","endpoint":"http://a2:8000","msg":"agent registered"}
+{"level":30,"time":1794877187656,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187656,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187666,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187657,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a2","endpoint":"http://a2:8000","msg":"agent registered"}
+{"level":30,"time":1794877187657,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":40,"time":1794877187666,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a1","msg":"health check failed"}
+{"level":30,"time":1794877187666,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a2","endpoint":"http://a2:8000","msg":"agent registered"}
+{"level":40,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","agentId":"a2","msg":"health check failed"}
+{"level":30,"time":1794877187667,"pid":63969,"hostname":"6c7e67c25451","name":"agent-mesh","msg":"agent registry shut down"}
+ ✓ src/__tests__/sdk.test.ts (9 tests) 19ms
+ ✓ src/__tests__/mesh.test.ts (13 tests) 17ms
+{"level":40,"time":1794877187675,"pid":63967,"hostname":"6c7e67c25451","name":"a2a-client","attempt":0,"delay":10,"error":"fail1","msg":"retrying A2A call"}
+ ✓ src/__tests__/a2a-client.test.ts (9 tests) 38ms
+
+ Test Files  4 passed (4)
+      Tests  43 passed (43)
+   Start at  16:59:47
+   Duration  462ms (transform 147ms, setup 0ms, collect 487ms, tests 88ms, environment 0ms, prepare 201ms)
+
+
+> @stem-agent/mcp-server@0.1.1 test
+> vitest run
+
+
+ RUN  v3.2.4 /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/mcp-server
+
+ ✓ src/__tests__/domain-persona.test.ts (30 tests) 8ms
+ ❯ src/__tests__/mcp-entrypoint.test.ts (19 tests | 9 failed) 12ms
+   ✓ MCP Entrypoint > src/mcp-entrypoint.ts source file exists 1ms
+   ✓ MCP Entrypoint > compiled dist/mcp-entrypoint.js exists after build 0ms
+   ✓ MCP Entrypoint — Persona Loading > loads and validates finance persona from file path 1ms
+   ✓ MCP Entrypoint — Persona Loading > loads and validates SRE persona from file path 1ms
+   ✓ MCP Entrypoint — Persona Loading > fails to parse invalid persona file content 1ms
+   ✓ MCP Entrypoint — Persona Loading > entrypoint source imports StemMCPServer correctly 0ms
+   ✓ MCP Entrypoint — Persona Loading > persona loader uses DomainPersonaSchema for validation 0ms
+   ✓ MCP Entrypoint — Persona Loading > entrypoint reads DOMAIN_PERSONA env var for persona path 0ms
+   ✓ MCP Entrypoint — Persona Loading > entrypoint writes to stderr (not stdout — reserved for MCP stdio) 0ms
+   ✓ MCP Entrypoint — Persona Loading > entrypoint handles graceful shutdown signals 0ms
+   × MCP Entrypoint — .mcp.json Configuration > .mcp.json exists at project root 4ms
+     → expected false to be true // Object.is equality
+   × MCP Entrypoint — .mcp.json Configuration > .mcp.json is valid JSON 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > .mcp.json has mcpServers key 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > .mcp.json defines generic, finance, and SRE servers 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > each server config points to mcp-entrypoint.js 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > finance server config has DOMAIN_PERSONA env 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > SRE server config has DOMAIN_PERSONA env 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > generic server config has no DOMAIN_PERSONA 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+   × MCP Entrypoint — .mcp.json Configuration > persona file paths in .mcp.json actually exist 0ms
+     → ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ✓ src/__tests__/stem-mcp-server.test.ts (27 tests) 42ms
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/__tests__/skill-and-rules.test.ts [ src/__tests__/skill-and-rules.test.ts ]
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.claude/rules/finance-domain.md'
+ ❯ src/__tests__/skill-and-rules.test.ts:109:21
+    107| 
+    108|   describe("finance-domain.md", () => {
+    109|     const content = readFileSync(resolve(ROOT, ".claude/rules/finance-…
+       |                     ^
+    110| 
+    111|     it("has frontmatter with globs targeting domains/finance/", () => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/10]⎯
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 9 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > .mcp.json exists at project root
+AssertionError: expected false to be true // Object.is equality
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- true[39m
+[31m+ false[39m
+
+ ❯ src/__tests__/mcp-entrypoint.test.ts:102:52
+    100| describe("MCP Entrypoint — .mcp.json Configuration", () => {
+    101|   it(".mcp.json exists at project root", () => {
+    102|     expect(existsSync(resolve(ROOT, ".mcp.json"))).toBe(true);
+       |                                                    ^
+    103|   });
+    104| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > .mcp.json is valid JSON
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:106:17
+    104| 
+    105|   it(".mcp.json is valid JSON", () => {
+    106|     const raw = readFileSync(resolve(ROOT, ".mcp.json"), "utf-8");
+       |                 ^
+    107|     expect(() => JSON.parse(raw)).not.toThrow();
+    108|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > .mcp.json has mcpServers key
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:111:31
+    109| 
+    110|   it(".mcp.json has mcpServers key", () => {
+    111|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    112|     expect(config.mcpServers).toBeDefined();
+    113|     expect(typeof config.mcpServers).toBe("object");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > .mcp.json defines generic, finance, and SRE servers
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:117:31
+    115| 
+    116|   it(".mcp.json defines generic, finance, and SRE servers", () => {
+    117|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    118|     expect(config.mcpServers["stem-agent-generic"]).toBeDefined();
+    119|     expect(config.mcpServers["stem-agent-finance"]).toBeDefined();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > each server config points to mcp-entrypoint.js
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:124:31
+    122| 
+    123|   it("each server config points to mcp-entrypoint.js", () => {
+    124|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    125|     for (const [name, server] of Object.entries(config.mcpServers)) {
+    126|       const s = server as { command: string; args: string[] };
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > finance server config has DOMAIN_PERSONA env
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:133:31
+    131| 
+    132|   it("finance server config has DOMAIN_PERSONA env", () => {
+    133|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    134|     const fin = config.mcpServers["stem-agent-finance"];
+    135|     expect(fin.env.DOMAIN_PERSONA).toBe("domains/finance/persona.json"…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > SRE server config has DOMAIN_PERSONA env
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:139:31
+    137| 
+    138|   it("SRE server config has DOMAIN_PERSONA env", () => {
+    139|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    140|     const sre = config.mcpServers["stem-agent-sre"];
+    141|     expect(sre.env.DOMAIN_PERSONA).toBe("domains/sre/persona.json");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > generic server config has no DOMAIN_PERSONA
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:145:31
+    143| 
+    144|   it("generic server config has no DOMAIN_PERSONA", () => {
+    145|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    146|     const generic = config.mcpServers["stem-agent-generic"];
+    147|     expect(generic.env.DOMAIN_PERSONA).toBeUndefined();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/10]⎯
+
+ FAIL  src/__tests__/mcp-entrypoint.test.ts > MCP Entrypoint — .mcp.json Configuration > persona file paths in .mcp.json actually exist
+Error: ENOENT: no such file or directory, open '/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/.mcp.json'
+ ❯ src/__tests__/mcp-entrypoint.test.ts:151:31
+    149| 
+    150|   it("persona file paths in .mcp.json actually exist", () => {
+    151|     const config = JSON.parse(readFileSync(resolve(ROOT, ".mcp.json"),…
+       |                               ^
+    152|     for (const [name, server] of Object.entries(config.mcpServers)) {
+    153|       const s = server as { env: Record<string, string> };
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/10]⎯
+
+
+ Test Files  2 failed | 2 passed (4)
+      Tests  9 failed | 67 passed (76)
+   Start at  16:59:48
+   Duration  572ms (transform 212ms, setup 0ms, collect 545ms, tests 62ms, environment 1ms, prepare 275ms)
+
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/mcp-server
+npm error workspace @stem-agent/mcp-server@0.1.1
+npm error location /Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-repaired/packages/mcp-server
+npm error command failed
+npm error command sh -c vitest run

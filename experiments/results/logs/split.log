@@ -1,0 +1,25 @@
+9 agents on ports 19400-19408
+[W] 10/95  0.6 min
+[W] 20/95  1.0 min
+[W] 30/95  1.4 min
+[S] 10/95  1.8 min
+[W] 40/95  1.8 min
+[W] 50/95  2.2 min
+[W] 60/95  2.6 min
+[S] 20/95  2.9 min
+[W] 70/95  3.0 min
+[W] 80/95  3.4 min
+[W] 90/95  3.7 min
+[W] 95/95  4.0 min
+[S] 30/95  4.3 min
+[S] 40/95  5.5 min
+[S] 50/95  6.7 min
+[S] 60/95  7.7 min
+[S] 70/95  8.8 min
+[S] 80/95  10.1 min
+[S] 90/95  11.3 min
+[S] 95/95  12.0 min
+W:whole      calls   290  errors 0  $0.354
+S:first      calls   296  errors 0  $0.483
+S:second     calls   352  errors 0  $1.074
+list cost of this invocation: $1.91; wall 12.0 min

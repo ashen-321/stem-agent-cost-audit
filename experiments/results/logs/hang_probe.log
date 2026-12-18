@@ -1,0 +1,665 @@
+{"level":30,"time":1794880954449,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Initializing StemAgent"}
+{"level":30,"time":1794880954449,"pid":74687,"hostname":"6c7e67c25451","name":"mcp-manager","count":0,"msg":"all auto-connect servers started"}
+{"level":30,"time":1794880954450,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","toolCount":0,"msg":"StemAgent initialized"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"482b22ee-6bfc-43ff-889c-202b49b31300","name":"phi_redaction_precheck","source":"plugin","msg":"skill registered"}
+{"level":30,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-manager","name":"phi_redaction_precheck","msg":"plugin skill registered"}
+{"level":30,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"persona-loader","tag":"healthcare","msg":"domain skills registered"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"741194fa-939a-456b-9bfe-3ac18899be2d","name":"literature_lookup","source":"plugin","msg":"skill registered"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"e5ba1db5-4591-4098-8a9c-c78232091a74","name":"drug_interaction_check","source":"plugin","msg":"skill registered"}
+{"level":30,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-manager","name":"literature_lookup","msg":"plugin skill registered"}
+{"level":30,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"skill-manager","name":"drug_interaction_check","msg":"plugin skill registered"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"persona-loader","tag":"clinical","compiled":"/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-llm/dist/domains/clinical/skills.js","msg":"no domain skills module for tag (skipping)"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"persona-loader","tag":"evidence-based-medicine","compiled":"/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-llm/dist/domains/evidence-based-medicine/skills.js","msg":"no domain skills module for tag (skipping)"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"persona-loader","tag":"pharmacovigilance","compiled":"/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-llm/dist/domains/pharmacovigilance/skills.js","msg":"no domain skills module for tag (skipping)"}
+{"level":20,"time":1794880954451,"pid":74687,"hostname":"6c7e67c25451","name":"persona-loader","tag":"hipaa","compiled":"/Users/alfreshe/Documents/papers/aaai27/workshop_stem/experiments/stem-agent-llm/dist/domains/hipaa/skills.js","msg":"no domain skills module for tag (skipping)"}
+{"level":30,"time":1794880954471,"pid":74687,"hostname":"6c7e67c25451","name":"agent-proxy","agent":"STEM Adaptive Agent","capabilities":[],"msg":"agent discovered"}
+{"level":30,"time":1794880954493,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"65a3ce58-dd6c-4474-8711-f50af0297d11","msg":"Processing message"}
+{"level":30,"time":1794880954495,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"c0e1ff21-36f2-4560-8073-11e4da242256","msg":"Processing message"}
+{"level":30,"time":1794880954496,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"8b8db823-3079-42ae-a2bd-c7b93ec7c225","msg":"Processing message"}
+{"level":30,"time":1794880954496,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"ab3dd5a3-5279-427c-80d0-be3fe37c9bf0","msg":"Processing message"}
+{"level":20,"time":1794880957829,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880957831,"pid":74687,"hostname":"6c7e67c25451","name":"user-context","callerId":"anonymous","msg":"default caller profile created"}
+{"level":30,"time":1794880957833,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"committed","msg":"Using acquired skill"}
+{"level":20,"time":1794880957835,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":1,"msg":"Retrying step"}
+{"level":30,"time":1794880957837,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"482b22ee-6bfc-43ff-889c-202b49b31300","name":"phi_redaction_precheck","from":"committed","to":"mature","msg":"skill maturity advanced"}
+{"level":20,"time":1794880957838,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"c85582e4-b6c3-43cd-84d0-3d332be4d6f4","msg":"episode stored"}
+{"level":20,"time":1794880957836,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":2,"msg":"Retrying step"}
+{"level":30,"time":1794880957855,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"4c3d80c9-2330-441e-a6c2-0f17ff595bd9","msg":"Processing message"}
+{"level":20,"time":1794880957876,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":30,"time":1794880957876,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"mature","msg":"Using acquired skill"}
+{"level":20,"time":1794880957876,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":1,"msg":"Retrying step"}
+{"level":20,"time":1794880957877,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"a47bd8c0-ee45-4b88-8da3-e7e22af9f021","msg":"episode stored"}
+{"level":20,"time":1794880957876,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":2,"msg":"Retrying step"}
+{"level":30,"time":1794880957880,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f5d29095-6638-44a9-beeb-3b22890437ac","msg":"Processing message"}
+{"level":20,"time":1794880958369,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":30,"time":1794880958369,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"mature","msg":"Using acquired skill"}
+{"level":20,"time":1794880958370,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":1,"msg":"Retrying step"}
+{"level":20,"time":1794880958371,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"786ef44b-f71e-4b97-8313-6e5d9f431d67","msg":"episode stored"}
+{"level":20,"time":1794880958370,"pid":74687,"hostname":"6c7e67c25451","name":"execution-engine","stepId":1,"attempt":2,"msg":"Retrying step"}
+{"level":30,"time":1794880958379,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"58b93585-810c-4556-81be-bd226a055250","msg":"Processing message"}
+{"level":20,"time":1794880958699,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":30,"time":1794880958699,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"mature","msg":"Using acquired skill"}
+{"level":20,"time":1794880958701,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"2b73c0c1-97e7-483d-b520-47b6b1a33272","name":"procedure_1794880958700","msg":"procedure learned"}
+{"level":20,"time":1794880958701,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"55541349-45a5-4871-9e8c-2d0283a8f0ff","msg":"episode stored"}
+{"level":20,"time":1794880958701,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"e0f4d68e-a51d-482a-bfef-07ddc90c9308","msg":"knowledge triple stored"}
+{"level":20,"time":1794880958702,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"ab3dd5a3-5279-427c-80d0-be3fe37c9bf0","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880958713,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"a99e8030-a0d5-45b1-af84-9d149cfd568f","msg":"Processing message"}
+{"level":20,"time":1794880960331,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":30,"time":1794880960333,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"mature","msg":"Using acquired skill"}
+{"level":20,"time":1794880960334,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"30f9d482-9024-4579-9a03-1498f64470f5","name":"procedure_1794880960334","msg":"procedure learned"}
+{"level":20,"time":1794880960335,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"b5fad51c-ae16-497f-b08e-aeeee2414b1f","msg":"episode stored"}
+{"level":20,"time":1794880960335,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"b38b89a3-770c-4da9-8b1d-98797efd8086","msg":"knowledge triple stored"}
+{"level":20,"time":1794880960337,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"58b93585-810c-4556-81be-bd226a055250","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880960348,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"4f07b114-89db-401a-a9bb-742ede6b9784","msg":"Processing message"}
+{"level":20,"time":1794880960410,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":30,"time":1794880960411,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","skillName":"phi_redaction_precheck","maturity":"mature","msg":"Using acquired skill"}
+{"level":20,"time":1794880960412,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"b73a10c1-10c2-4a9f-99a6-b171a41dc3f5","name":"procedure_1794880960411","msg":"procedure learned"}
+{"level":20,"time":1794880960412,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"fbb0a06c-3edc-4606-9006-55da62b74b63","msg":"episode stored"}
+{"level":20,"time":1794880960412,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"4c2023a4-16ed-4054-8432-805c3f5de942","msg":"knowledge triple stored"}
+{"level":20,"time":1794880960415,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"3d61774f-141b-4ef1-b1fa-8949aa856351","name":"auto_intent:question_tool:phi_redaction_precheck_question","source":"crystallized","msg":"skill registered"}
+{"level":30,"time":1794880960415,"pid":74687,"hostname":"6c7e67c25451","name":"skill-manager","name":"auto_intent:question_tool:phi_redaction_precheck_question","intentPatterns":["question","undefined","healthcareagent"],"msg":"skill crystallized from episode patterns"}
+{"level":20,"time":1794880960415,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"4c3d80c9-2330-441e-a6c2-0f17ff595bd9","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880960424,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f1fddbca-d9e3-4b06-ae82-d5bac7527d15","msg":"Processing message"}
+{"level":20,"time":1794880960551,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794880960552,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880961753,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880961754,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880963027,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880963028,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880963780,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794880963781,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794880970194,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880970196,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880970195,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794880970344,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880970344,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880970344,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794880973189,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880973189,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880973189,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880973218,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e31cd866-fac2-498b-8492-e165e1424b53","name":"procedure_1794880973217","msg":"procedure learned"}
+{"level":20,"time":1794880973218,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e3a884e5-0ff3-4ec9-8305-8c8b30a3560c","msg":"episode stored"}
+{"level":20,"time":1794880973218,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"e1d5657e-1d81-4cd0-b944-9a8d08251df0","msg":"knowledge triple stored"}
+{"level":20,"time":1794880973222,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"a99e8030-a0d5-45b1-af84-9d149cfd568f","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880973234,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"1e37c010-d66d-4649-a602-3768e954eb57","msg":"Processing message"}
+{"level":20,"time":1794880974396,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880974396,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880976084,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794880976084,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880977430,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"1af4f2a7-4616-4b27-99c8-cb95849afd7b","name":"procedure_1794880977429","msg":"procedure learned"}
+{"level":20,"time":1794880977430,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e732d0d7-7dc5-4930-a219-622651aea6f4","msg":"episode stored"}
+{"level":20,"time":1794880977430,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"ffa05558-1687-448e-86ec-ab3b8ed606a0","msg":"knowledge triple stored"}
+{"level":20,"time":1794880977432,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"4f07b114-89db-401a-a9bb-742ede6b9784","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880977445,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"9bcc4839-79c6-4685-9f55-1ff90c9b6765","msg":"Processing message"}
+{"level":20,"time":1794880979752,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"3fb992a3-eb0e-46b8-b14d-1310896d2c10","name":"procedure_1794880979752","msg":"procedure learned"}
+{"level":20,"time":1794880979753,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"1f187f5a-358a-4ab4-b8a0-31cf352558c2","msg":"episode stored"}
+{"level":20,"time":1794880979753,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"abec5388-5533-4f61-9001-e312a912da0c","msg":"knowledge triple stored"}
+{"level":20,"time":1794880979755,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f1fddbca-d9e3-4b06-ae82-d5bac7527d15","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":20,"time":1794880979755,"pid":74687,"hostname":"6c7e67c25451","name":"skill-registry","id":"4cdc7592-853f-4959-b8f5-34583f605a0a","name":"auto_intent:question_question","source":"crystallized","msg":"skill registered"}
+{"level":30,"time":1794880979755,"pid":74687,"hostname":"6c7e67c25451","name":"skill-manager","name":"auto_intent:question_question","intentPatterns":["question","undefined","healthcareagent"],"msg":"skill crystallized from episode patterns"}
+{"level":30,"time":1794880979763,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"cabc7bb8-f743-4938-a071-389e5ff14721","msg":"Processing message"}
+{"level":20,"time":1794880980118,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880980119,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880982061,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880982062,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880983811,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880983812,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880985164,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"5e549a68-a5c7-4cd0-8a6b-3631b73171af","name":"procedure_1794880985164","msg":"procedure learned"}
+{"level":20,"time":1794880985165,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"0733a859-6eff-472d-b130-5aac0e7a2650","msg":"episode stored"}
+{"level":20,"time":1794880985165,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"90f17e7c-7cbc-42ec-83bb-9986aabf630c","msg":"knowledge triple stored"}
+{"level":20,"time":1794880985166,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f5d29095-6638-44a9-beeb-3b22890437ac","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880985180,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d24e961d-f054-4d04-9602-6492cfeda2dd","msg":"Processing message"}
+{"level":20,"time":1794880988060,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794880988061,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794880988189,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880988189,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880988189,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880989282,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"c68a57ee-fc5c-443f-9950-a06b68d0b054","name":"procedure_1794880989282","msg":"procedure learned"}
+{"level":20,"time":1794880989283,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"7545be1d-c356-420d-9e17-3faab70d5b30","msg":"episode stored"}
+{"level":20,"time":1794880989283,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"46a15167-2a87-4bda-969f-f848aad28511","msg":"knowledge triple stored"}
+{"level":20,"time":1794880989284,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"1e37c010-d66d-4649-a602-3768e954eb57","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880989293,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"a6359b80-a494-4781-a1bd-77e38c3bb670","msg":"Processing message"}
+{"level":20,"time":1794880993003,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794880993003,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794880993633,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880993634,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880993634,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880993807,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"369f5581-63fc-42ff-a529-3188a5087b0a","name":"procedure_1794880993807","msg":"procedure learned"}
+{"level":20,"time":1794880993808,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"efe68256-a6b5-4456-93a3-b78f3a9ac178","msg":"episode stored"}
+{"level":20,"time":1794880993808,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"a3f25579-e888-4792-bb03-96f8f89252e7","msg":"knowledge triple stored"}
+{"level":20,"time":1794880993810,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"9bcc4839-79c6-4685-9f55-1ff90c9b6765","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880993820,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"6bc90b5c-8ead-4b07-82c1-ba3cd73b1b0f","msg":"Processing message"}
+{"level":20,"time":1794880996367,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880996367,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794880997205,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"f6b2b140-95b2-4f97-852a-820e3e02e028","name":"procedure_1794880997204","msg":"procedure learned"}
+{"level":20,"time":1794880997205,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"f34fd063-cd82-40b4-b0fd-2d90994e1ef0","msg":"episode stored"}
+{"level":20,"time":1794880997205,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"8ddcf07a-357e-4773-ab62-bbb4e9fadb81","msg":"knowledge triple stored"}
+{"level":20,"time":1794880997207,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"cabc7bb8-f743-4938-a071-389e5ff14721","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794880997217,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"a229326c-2742-42e1-bc6d-5b663307f0c6","msg":"Processing message"}
+{"level":40,"time":1794880999324,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794880999325,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794880999325,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794880999864,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794880999865,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881001691,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881001692,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881001692,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881003796,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881003796,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881003796,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881004219,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"7257bc63-307d-4ab9-a81e-4965a7a97ac3","name":"procedure_1794881004218","msg":"procedure learned"}
+{"level":20,"time":1794881004219,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"380e6022-bbfc-4359-b1c3-0131d6872916","msg":"episode stored"}
+{"level":20,"time":1794881004219,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"5313de5a-8513-4a8e-8ff0-8d6d42880e39","msg":"knowledge triple stored"}
+{"level":20,"time":1794881004221,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d24e961d-f054-4d04-9602-6492cfeda2dd","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794881004235,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"e5c73e34-f2aa-4ca0-9090-3e9bcc6d4c2c","msg":"Processing message"}
+{"level":20,"time":1794881005158,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"3a565ba9-21d3-43c8-92b3-feceb88442b3","name":"procedure_1794881005158","msg":"procedure learned"}
+{"level":20,"time":1794881005159,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"99529792-22aa-4664-b472-9bb1c0a9a7cf","msg":"episode stored"}
+{"level":20,"time":1794881005159,"pid":74687,"hostname":"6c7e67c25451","name":"semantic-memory","id":"d11c50f0-c9d3-4790-8781-05f6ceda61c8","msg":"knowledge triple stored"}
+{"level":20,"time":1794881005161,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"a6359b80-a494-4781-a1bd-77e38c3bb670","intent":"question","reward":1,"msg":"experience distilled"}
+{"level":30,"time":1794881005168,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"9c4645d3-e5d2-4b16-bf94-a4a34a0c18e4","msg":"Processing message"}
+{"level":20,"time":1794881006907,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881006907,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881007475,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881007476,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881008966,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"a9a18333-3619-4ed8-af4b-f465c80e0f38","name":"procedure_1794881008966","msg":"procedure learned"}
+{"level":20,"time":1794881008966,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"7b3a3698-ce6c-41cd-9ed8-82ceae3457ab","msg":"episode stored"}
+{"level":30,"time":1794881008976,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d6353075-bfa2-42da-a8f3-f3912d7a2e85","msg":"Processing message"}
+{"level":40,"time":1794881011112,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881011113,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881011112,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881011833,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881011834,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881014080,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"fb284686-673b-4707-b56d-178e7028f888","name":"procedure_1794881014080","msg":"procedure learned"}
+{"level":20,"time":1794881014081,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"edb924f5-9043-4605-9da7-babcfc326b86","msg":"episode stored"}
+{"level":30,"time":1794881014091,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"8b08ebd4-1a10-446c-b7ad-ce4525683bed","msg":"Processing message"}
+{"level":40,"time":1794881015516,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881015517,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881015516,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881017430,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881017431,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881019800,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881019801,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881019801,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881020340,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881020341,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881020340,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881020581,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"4f88cc0d-69dd-4bc9-adcf-78cdbdd3555c","name":"procedure_1794881020581","msg":"procedure learned"}
+{"level":20,"time":1794881020582,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"12260557-519a-4c5e-acfb-f9f96f5bb8ea","msg":"episode stored"}
+{"level":30,"time":1794881020590,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"65315b6d-bb43-49fa-8a39-dc1d0416bc37","msg":"Processing message"}
+{"level":20,"time":1794881021982,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"98e303b0-4f5e-4302-a7de-92c5b3400849","name":"procedure_1794881021981","msg":"procedure learned"}
+{"level":20,"time":1794881021982,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e40d71e4-e949-47c2-9db8-1fc2172f0c83","msg":"episode stored"}
+{"level":30,"time":1794881021989,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"5035fb94-7572-41e6-a998-f1abc7b35d54","msg":"Processing message"}
+{"level":20,"time":1794881022865,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e3e24ddb-b8fb-48d0-bba4-e3f849eb2eb9","name":"procedure_1794881022865","msg":"procedure learned"}
+{"level":20,"time":1794881022866,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"701a09ef-d9de-4fb1-83c7-7776a7fb65a2","msg":"episode stored"}
+{"level":30,"time":1794881022874,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"2ad2d873-9d5e-4dc4-b493-63552963d44c","msg":"Processing message"}
+{"level":20,"time":1794881023149,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881023149,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881024473,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881024474,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881026146,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881026146,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881029377,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881029378,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881029377,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881031895,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"7f7c7659-16ac-4d98-9ac9-36a404460e51","name":"procedure_1794881031894","msg":"procedure learned"}
+{"level":20,"time":1794881031895,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"70717be6-0b5c-477f-b160-d022c931801e","msg":"episode stored"}
+{"level":30,"time":1794881031909,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"51b0e3fa-c7fe-4410-a4c7-dc22f89bb0f7","msg":"Processing message"}
+{"level":40,"time":1794881032268,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881032269,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881032268,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881033214,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881033215,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881033214,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881033983,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881033983,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881033983,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881034768,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"ce2033a8-a427-4b6f-9b56-37c4900d7d37","name":"procedure_1794881034768","msg":"procedure learned"}
+{"level":20,"time":1794881034769,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"5742ba74-dcdb-4d9e-aa43-1033486d1585","msg":"episode stored"}
+{"level":30,"time":1794881034770,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"499ba6fe-36e0-4b04-9070-d531291bce32","msg":"Processing message"}
+{"level":20,"time":1794881034922,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881034923,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881037316,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881037317,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881038491,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"6992ef76-7bc3-4ed4-a268-da7dd447664f","name":"procedure_1794881038491","msg":"procedure learned"}
+{"level":20,"time":1794881038492,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"3e7c07b0-050c-4848-8b76-bad612d8d72b","msg":"episode stored"}
+{"level":30,"time":1794881038507,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"b8e9b623-8448-482b-9107-1590dd7e7099","msg":"Processing message"}
+{"level":20,"time":1794881039060,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"8b4890e7-c2a6-4731-a9c8-8314207c480d","name":"procedure_1794881039060","msg":"procedure learned"}
+{"level":20,"time":1794881039060,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"63fc336e-c4e6-45c4-882f-a8eae1acd1c3","msg":"episode stored"}
+{"level":30,"time":1794881039073,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"1f352230-5dac-436a-8a68-4fed5849f022","msg":"Processing message"}
+{"level":20,"time":1794881041183,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881041184,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881042136,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881042137,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881046065,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881046066,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881046066,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881047605,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881047607,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881047606,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881050150,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"feb2ddff-fd05-4cbe-992c-7b5b9314bd81","name":"procedure_1794881050148","msg":"procedure learned"}
+{"level":20,"time":1794881050151,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d3547c2c-afa5-4ff2-be69-acaf11cffc4a","msg":"episode stored"}
+{"level":30,"time":1794881050164,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"b88569ee-979e-44ce-8891-f309aeddd179","msg":"Processing message"}
+{"level":20,"time":1794881050640,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"06cb1cfa-52e8-4f79-9bd2-7ed74b188914","name":"procedure_1794881050640","msg":"procedure learned"}
+{"level":20,"time":1794881050641,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"7dff32fa-0f17-43ef-ada5-74d35aa5d167","msg":"episode stored"}
+{"level":30,"time":1794881050654,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"73c4743a-bfa5-44e6-90fb-141d513d5084","msg":"Processing message"}
+{"level":40,"time":1794881051620,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881051621,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881051620,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881053339,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881053339,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881053685,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881053685,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881054725,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"8fee9040-4144-4dc1-92bb-b504b927038f","name":"procedure_1794881054724","msg":"procedure learned"}
+{"level":20,"time":1794881054725,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"9151860c-c7b9-4225-874c-e64186c850ef","msg":"episode stored"}
+{"level":30,"time":1794881054737,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"ea756c15-8b5c-445f-b484-ad5fd20f37d6","msg":"Processing message"}
+{"level":40,"time":1794881056012,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881056013,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881056012,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881057427,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881057427,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881059961,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"de00ba40-3e16-4b2a-a834-a67a999d6c3b","name":"procedure_1794881059960","msg":"procedure learned"}
+{"level":20,"time":1794881059961,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"8ad6ace7-70cf-46ae-a1c7-219f88d80581","msg":"episode stored"}
+{"level":30,"time":1794881059971,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"52409f2f-fccd-4987-9dc6-700de2946ce8","msg":"Processing message"}
+{"level":40,"time":1794881063299,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881063301,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881063300,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881063318,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881063319,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881063710,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881063711,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881063711,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881066432,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"9e4a7600-55c4-4f4b-8ae6-aa0fe4e39279","name":"procedure_1794881066431","msg":"procedure learned"}
+{"level":20,"time":1794881066432,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"52523f0f-6e61-457e-80fa-b23e63d63e6a","msg":"episode stored"}
+{"level":30,"time":1794881066442,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"c71563aa-295d-4f35-b4cc-9ed053651432","msg":"Processing message"}
+{"level":20,"time":1794881067597,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"9ce512c4-f635-47c1-86c5-82b4d60d5569","name":"procedure_1794881067597","msg":"procedure learned"}
+{"level":20,"time":1794881067598,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"5c256948-d1e5-406e-848f-d54d0f8178c4","msg":"episode stored"}
+{"level":30,"time":1794881067603,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"35ef059e-65d1-4d25-be37-1639637a3f6e","msg":"Processing message"}
+{"level":40,"time":1794881067774,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881067774,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881067774,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881069332,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881069332,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881070264,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881070265,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881072271,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"28e192d4-c29d-4d9a-8cee-8ebe51314c7d","name":"procedure_1794881072271","msg":"procedure learned"}
+{"level":20,"time":1794881072272,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"1fa595e3-2a38-456f-8c1c-bac3175349c6","msg":"episode stored"}
+{"level":30,"time":1794881072284,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"347f8bda-3815-4e43-a611-0aef296068e5","msg":"Processing message"}
+{"level":40,"time":1794881073273,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881073273,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881073273,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881074478,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881074478,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881077691,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"ac82e408-f825-47fb-92e1-c4e540690e35","name":"procedure_1794881077691","msg":"procedure learned"}
+{"level":20,"time":1794881077693,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"dad1e096-ebd1-415f-9c18-e66dbbc7d0be","msg":"episode stored"}
+{"level":30,"time":1794881077705,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"048acc30-c49f-4ae9-bf41-79950f70b658","msg":"Processing message"}
+{"level":40,"time":1794881077929,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881077930,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881077929,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881079693,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881079694,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881079694,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881080264,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881080264,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881084619,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881084619,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881084619,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881085108,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"284d38c9-f1bb-40dd-a5e0-41c5adad30dd","name":"procedure_1794881085107","msg":"procedure learned"}
+{"level":20,"time":1794881085108,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d4948af3-ebdc-498e-a847-3f5862661e92","msg":"episode stored"}
+{"level":30,"time":1794881085114,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"4bbc18d5-474d-423c-a2cb-04f6ab3b7046","msg":"Processing message"}
+{"level":20,"time":1794881085384,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"8ae3dd51-b8ef-4bae-9d28-f9e135d8a078","name":"procedure_1794881085383","msg":"procedure learned"}
+{"level":20,"time":1794881085385,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"585ac9b4-59e5-48ce-84e1-42a4d945304e","msg":"episode stored"}
+{"level":30,"time":1794881085393,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d3366314-d481-4c13-91f3-6657bcb6f8bc","msg":"Processing message"}
+{"level":20,"time":1794881087437,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"117d03a4-c086-4842-95f5-309f3539457f","name":"procedure_1794881087437","msg":"procedure learned"}
+{"level":20,"time":1794881087438,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"ad051218-3834-4b1d-93ba-ba7e2edb06f7","msg":"episode stored"}
+{"level":30,"time":1794881087447,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f72b6f67-5002-49b4-8e2e-f19be4d5f3f7","msg":"Processing message"}
+{"level":20,"time":1794881088072,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881088072,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881088620,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881088620,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881090001,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881090002,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881090986,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881090987,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881090987,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881093798,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"4d659b32-075d-44aa-8c15-6b843d50c5d1","name":"procedure_1794881093798","msg":"procedure learned"}
+{"level":20,"time":1794881093798,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"72e6442a-9f1e-464c-a049-5f7ae9d9fdd9","msg":"episode stored"}
+{"level":30,"time":1794881093802,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d76feb22-384a-4386-aa85-b9c560359d67","msg":"Processing message"}
+{"level":20,"time":1794881095969,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881095969,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881097485,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881097487,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881097486,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881098088,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881098089,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881098089,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881098638,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881098639,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881098638,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881101218,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"6ba9449e-840b-49b9-ad5f-dfe0728edbfc","name":"procedure_1794881101218","msg":"procedure learned"}
+{"level":20,"time":1794881101219,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"3ee8e8b2-4f2e-4c6d-ae81-d542807df4f1","msg":"episode stored"}
+{"level":30,"time":1794881101230,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"c01d7a08-6d25-4fda-9b21-6108483b5a97","msg":"Processing message"}
+{"level":20,"time":1794881102053,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e8e7e07c-b350-4d3e-b041-5eefb80bc315","name":"procedure_1794881102052","msg":"procedure learned"}
+{"level":20,"time":1794881102054,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"c4bd5874-2fb0-4db3-8633-d54181afbf7e","msg":"episode stored"}
+{"level":30,"time":1794881102064,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"7ebcae5a-43f2-49be-9fb0-eeb80519ddb0","msg":"Processing message"}
+{"level":20,"time":1794881103375,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"40c7b8a2-6624-40d3-a714-51c14528a40b","name":"procedure_1794881103375","msg":"procedure learned"}
+{"level":20,"time":1794881103376,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"a960a0cd-a4d5-430d-b49d-0c7179eaffeb","msg":"episode stored"}
+{"level":30,"time":1794881103386,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"ca6ddaee-1985-4b52-b7b2-ea3652e696e4","msg":"Processing message"}
+{"level":20,"time":1794881103585,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881103585,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881104609,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881104609,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881104725,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881104726,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881104725,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881106286,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881106286,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881107739,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"f2f68355-c07a-4844-b1a3-52461090b05a","name":"procedure_1794881107739","msg":"procedure learned"}
+{"level":20,"time":1794881107740,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d74c6604-d910-4190-8bd0-387dae16bb4d","msg":"episode stored"}
+{"level":30,"time":1794881107750,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"98e26210-d272-46cb-ae0b-ce17c0363c37","msg":"Processing message"}
+{"level":20,"time":1794881110353,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881110354,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881112104,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881112105,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881112104,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881113998,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881113999,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881113998,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881116717,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881116717,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881116717,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881117355,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"37921fc9-2cff-4cfa-8172-e886b9b23c1f","name":"procedure_1794881117355","msg":"procedure learned"}
+{"level":20,"time":1794881117355,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"212d7a2d-5c6d-48af-8bb9-60650e49eec7","msg":"episode stored"}
+{"level":30,"time":1794881117364,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"729a0be3-9cfb-4d38-bc63-ca591d1bb43f","msg":"Processing message"}
+{"level":20,"time":1794881118974,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.03,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881118975,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881119241,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"10832c8b-e9cc-4a0b-b4f9-980eea832e23","name":"procedure_1794881119240","msg":"procedure learned"}
+{"level":20,"time":1794881119241,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"4607913f-ebd5-42e9-9475-ae3e3a065b2b","msg":"episode stored"}
+{"level":30,"time":1794881119251,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"b3d92fb6-7cd2-4227-90d1-2cb1080c9d25","msg":"Processing message"}
+{"level":20,"time":1794881121125,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881121125,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881121379,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"c7a2544b-e146-4d8c-ad30-d8d9439daef3","name":"procedure_1794881121379","msg":"procedure learned"}
+{"level":20,"time":1794881121380,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"39deb0d8-7f7c-40f0-b2af-fa5d7d3c55f0","msg":"episode stored"}
+{"level":30,"time":1794881121388,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"9d14f872-ff6b-449b-a2a5-da111a4d4b3a","msg":"Processing message"}
+{"level":20,"time":1794881121743,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881121744,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881121976,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"7e6e41ce-9ebc-4326-9e34-0032819a2b70","name":"procedure_1794881121976","msg":"procedure learned"}
+{"level":20,"time":1794881121977,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"9e5296e5-517c-407f-8dc9-37615515ffaf","msg":"episode stored"}
+{"level":30,"time":1794881121987,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"6504fea8-2ee5-4256-b141-ef4fac9cf93d","msg":"Processing message"}
+{"level":20,"time":1794881123885,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881123885,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881124342,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881124343,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881128826,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881128827,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881128827,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881130291,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881130292,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881130292,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881132274,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"bdce44b3-b22e-400c-b302-64e8e1c89ca5","name":"procedure_1794881132274","msg":"procedure learned"}
+{"level":20,"time":1794881132275,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"ec40727a-72fa-4ef3-a766-fa0680e45189","msg":"episode stored"}
+{"level":30,"time":1794881132280,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"2670c9c8-e354-4820-ae55-cbeb308ec356","msg":"Processing message"}
+{"level":20,"time":1794881133313,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881133313,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":40,"time":1794881134150,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881134151,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881134150,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881134706,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"4428d2bd-bb86-4c2a-bd88-0898882d401f","name":"procedure_1794881134706","msg":"procedure learned"}
+{"level":20,"time":1794881134707,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"84fe94cd-7661-4482-98f3-fdf182d0e02d","msg":"episode stored"}
+{"level":30,"time":1794881134714,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"662c6489-4533-478e-9e25-3b48f9d741ea","msg":"Processing message"}
+{"level":20,"time":1794881135010,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881135010,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881135637,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"56315364-fed1-412c-ab73-a5f26b97e495","name":"procedure_1794881135637","msg":"procedure learned"}
+{"level":20,"time":1794881135638,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"887901e9-b369-48b5-8896-1f74c4fd8e14","msg":"episode stored"}
+{"level":30,"time":1794881135648,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"5e4cd517-f23f-4ab9-8cec-62c2cac01aa0","msg":"Processing message"}
+{"level":20,"time":1794881138020,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881138020,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881138077,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881138077,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881139958,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"60f97894-552d-4f3a-b35c-a7f27952d1b6","name":"procedure_1794881139957","msg":"procedure learned"}
+{"level":20,"time":1794881139958,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"8f1f5c9d-6f51-4006-bd53-7095bdaedb0d","msg":"episode stored"}
+{"level":30,"time":1794881139964,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"67417b5a-02ac-4198-bb78-b8d596de3973","msg":"Processing message"}
+{"level":20,"time":1794881143408,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881143408,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881144275,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881144276,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881144276,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881145676,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881145677,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881145677,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881147474,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"8dd9a99c-68b3-4853-af7d-45e58899dadb","name":"procedure_1794881147473","msg":"procedure learned"}
+{"level":20,"time":1794881147475,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"193f6bf3-c984-462c-9029-af0387846746","msg":"episode stored"}
+{"level":30,"time":1794881147485,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f37d009f-2aa7-4174-add1-4735c3da48c3","msg":"Processing message"}
+{"level":20,"time":1794881148844,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881148845,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881148986,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"d169d902-9cd5-47a5-a3a2-ec2e2e98db53","name":"procedure_1794881148985","msg":"procedure learned"}
+{"level":20,"time":1794881148987,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"bfc82395-ee6f-48b7-8cc0-c16beac5132f","msg":"episode stored"}
+{"level":30,"time":1794881148996,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"11dcb8e2-98d7-475e-ab9c-90113e78d521","msg":"Processing message"}
+{"level":20,"time":1794881150294,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881150294,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881151115,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"afe56bb3-7c4b-40e1-ad1e-3ea3e72b4ce6","name":"procedure_1794881151114","msg":"procedure learned"}
+{"level":20,"time":1794881151116,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e97be202-4381-429c-94b3-5b2f30ac6242","msg":"episode stored"}
+{"level":30,"time":1794881151124,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"36b2bed1-4f60-4627-8c0a-5fa683f9937d","msg":"Processing message"}
+{"level":40,"time":1794881152141,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881152142,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881152141,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881153060,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881153060,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881154175,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881154175,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881157219,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"fc99d0ec-6c2e-4f52-8d40-2b4187a5782b","name":"procedure_1794881157218","msg":"procedure learned"}
+{"level":20,"time":1794881157219,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"4a6d27cc-4151-4c0b-ae7e-aab0d9eb7890","msg":"episode stored"}
+{"level":30,"time":1794881157231,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"140225d7-c48a-4690-9c45-d0e52673dd31","msg":"Processing message"}
+{"level":40,"time":1794881159128,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881159129,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881159129,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881160025,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881160026,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881161503,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881161504,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881161503,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881162955,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"52ad8aa8-b77f-4914-a18a-a12d7811c719","name":"procedure_1794881162955","msg":"procedure learned"}
+{"level":20,"time":1794881162956,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d50a5dbc-de82-4cae-8c16-45efc45c066e","msg":"episode stored"}
+{"level":30,"time":1794881162958,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"e53a94db-62f3-4cc6-8bee-ac71a1520c1a","msg":"Processing message"}
+{"level":40,"time":1794881163116,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881163116,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881163116,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881165631,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881165631,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881166704,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"63de88a4-437b-48dc-ab8f-ab6c90f26290","name":"procedure_1794881166703","msg":"procedure learned"}
+{"level":20,"time":1794881166704,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"a40c61b4-fd59-4ab2-a465-4634b734100f","msg":"episode stored"}
+{"level":30,"time":1794881166715,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"875670f9-986d-41b3-bbda-49e581caf6bb","msg":"Processing message"}
+{"level":20,"time":1794881169460,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881169461,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881169971,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881169972,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881169972,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881170750,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"0e7cbe4c-1d33-4635-9467-fb146326d751","name":"procedure_1794881170750","msg":"procedure learned"}
+{"level":20,"time":1794881170751,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"7f394d5a-2732-4b1b-bc22-f83296c61a56","msg":"episode stored"}
+{"level":30,"time":1794881170764,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"05b2f2eb-f24b-4fc1-8146-129404775eef","msg":"Processing message"}
+{"level":20,"time":1794881173089,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881173089,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881173647,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881173648,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881173648,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881175866,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e92aed28-e116-4c9d-9ff3-96f014dbe1ca","name":"procedure_1794881175866","msg":"procedure learned"}
+{"level":20,"time":1794881175867,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"39486e48-703f-4cc4-89df-0b67a383810e","msg":"episode stored"}
+{"level":30,"time":1794881175877,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"1547fb78-c765-4fd0-977b-faeab8ff65a3","msg":"Processing message"}
+{"level":40,"time":1794881178730,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881178731,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881178730,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881179198,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881179198,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881182184,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881182184,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881183101,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"664f2c81-dd9f-42d3-ba59-8e57643dbc85","name":"procedure_1794881183101","msg":"procedure learned"}
+{"level":20,"time":1794881183101,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"737f4db8-c284-4e9b-8ca5-7ac5451df53b","msg":"episode stored"}
+{"level":30,"time":1794881183107,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"38121b14-0b10-4e2a-b3fc-721ed258a947","msg":"Processing message"}
+{"level":20,"time":1794881183656,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"001e0ce4-6aa2-4039-9732-2cbe6cf394f4","name":"procedure_1794881183656","msg":"procedure learned"}
+{"level":20,"time":1794881183657,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"dab45f79-bcf5-4e1f-8228-49bb8b63766d","msg":"episode stored"}
+{"level":30,"time":1794881183666,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"de2c15b6-1a1c-4c11-959b-7172bde8da19","msg":"Processing message"}
+{"level":20,"time":1794881186038,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881186038,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881186695,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"f2e7dfbf-0428-4d15-b751-ea950ea530ec","name":"procedure_1794881186695","msg":"procedure learned"}
+{"level":20,"time":1794881186696,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d2ff7ab7-c660-42b4-a2c7-e26cdadce3b1","msg":"episode stored"}
+{"level":30,"time":1794881186705,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"42ed126b-7abc-4782-a870-5e8b546a90ed","msg":"Processing message"}
+{"level":20,"time":1794881186984,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881186984,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881187594,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881187595,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881187594,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881189855,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881189855,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881191508,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e3885551-805d-4e08-a37c-e8245e933da7","name":"procedure_1794881191508","msg":"procedure learned"}
+{"level":20,"time":1794881191509,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"4b8a7198-eaaf-4777-a152-089276bae697","msg":"episode stored"}
+{"level":30,"time":1794881191517,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"1138505a-d00f-467a-b25d-5c563679cbbf","msg":"Processing message"}
+{"level":20,"time":1794881195465,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"complex","msg":"LLM perception complete"}
+{"level":20,"time":1794881195465,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881196383,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881196383,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881196383,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881197124,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881197125,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":40,"time":1794881199355,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881199356,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881199356,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881199985,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"d7605407-5202-463a-a6c2-4a3b38b460a4","name":"procedure_1794881199985","msg":"procedure learned"}
+{"level":20,"time":1794881199986,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"f59a4f1d-9c82-4a40-b423-d083d365ca6b","msg":"episode stored"}
+{"level":30,"time":1794881199992,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"7542699c-a236-484a-a068-2a257a18bfbf","msg":"Processing message"}
+{"level":20,"time":1794881200527,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e506729c-3049-41a2-b623-d4434cfe81fc","name":"procedure_1794881200526","msg":"procedure learned"}
+{"level":20,"time":1794881200528,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"0f04f6bc-7eea-4ec0-b985-875c742bb2bc","msg":"episode stored"}
+{"level":30,"time":1794881200536,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"6978ec49-b0c7-45f7-bde4-ef2de72f3102","msg":"Processing message"}
+{"level":20,"time":1794881202423,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881202423,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881202895,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"dd2612a0-58c8-49c0-a6f1-a0eed69d9c9d","name":"procedure_1794881202895","msg":"procedure learned"}
+{"level":20,"time":1794881202895,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"c99cc7d9-630f-498c-b773-7b53c6e8ebe8","msg":"episode stored"}
+{"level":30,"time":1794881202898,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"3f54d5fc-8f2a-4c5e-978f-7227d2cb4ad8","msg":"Processing message"}
+{"level":20,"time":1794881203578,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881203578,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881204205,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881204207,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881204206,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881205242,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881205242,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881208963,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"5c943697-bc81-44d5-ab3b-f4dc081d39a9","name":"procedure_1794881208963","msg":"procedure learned"}
+{"level":20,"time":1794881208964,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"51925342-7669-43a7-8b11-8f69089d80f6","msg":"episode stored"}
+{"level":30,"time":1794881208975,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"bcd93fe9-c9f3-4750-941d-544884a553c6","msg":"Processing message"}
+{"level":40,"time":1794881211501,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881211502,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881211501,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881211710,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881211710,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881213598,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881213600,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":40,"time":1794881213843,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881213843,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881213843,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881215238,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"d05b01ea-8d96-4e52-b0bd-f088aea92dcc","name":"procedure_1794881215237","msg":"procedure learned"}
+{"level":20,"time":1794881215238,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"92292119-73b1-48d4-b9c6-6aaaee4a30f6","msg":"episode stored"}
+{"level":30,"time":1794881215248,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"68390dbb-03d2-4183-ba12-2f973e8e69f7","msg":"Processing message"}
+{"level":20,"time":1794881216313,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"a028c61c-0542-4bbf-9c39-c2e6612b0826","name":"procedure_1794881216313","msg":"procedure learned"}
+{"level":20,"time":1794881216314,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d21d7025-3887-4615-b33b-228f5781784f","msg":"episode stored"}
+{"level":30,"time":1794881216324,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"8c6b3a20-1d31-4c62-85d7-c4a7017d5362","msg":"Processing message"}
+{"level":20,"time":1794881216683,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"3ad7af9f-dc66-4cbe-ba82-6a4807d1593a","name":"procedure_1794881216683","msg":"procedure learned"}
+{"level":20,"time":1794881216684,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"a59e0ef3-4446-49e6-8ae9-96b963811562","msg":"episode stored"}
+{"level":30,"time":1794881216691,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"12186396-cbe6-4471-9078-751563f6fdd5","msg":"Processing message"}
+{"level":20,"time":1794881217795,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881217795,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881218954,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881218955,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881219197,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881219198,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881220576,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881220577,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881220576,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881223195,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"a802d9cd-1898-4476-9320-28e726db4b79","name":"procedure_1794881223194","msg":"procedure learned"}
+{"level":20,"time":1794881223195,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"0fab19f3-0593-4f74-90b4-b056421f2502","msg":"episode stored"}
+{"level":30,"time":1794881223205,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f767eaca-f40c-4c09-a9db-1e8fbb12f27c","msg":"Processing message"}
+{"level":20,"time":1794881225836,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881225836,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":40,"time":1794881228313,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881228313,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881228313,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881228418,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881228418,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881228418,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881228780,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881228781,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881228780,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881231087,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"a62dd9dd-b9d8-4517-a245-637a7d749ed6","name":"procedure_1794881231086","msg":"procedure learned"}
+{"level":20,"time":1794881231087,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"d61f33da-f7f4-49a0-ae6f-491b2d87203b","msg":"episode stored"}
+{"level":30,"time":1794881231090,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"afd7853b-2215-41c9-8b1c-cfdee7855cb3","msg":"Processing message"}
+{"level":20,"time":1794881232653,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"848bc7d2-d864-4075-92be-641d51e99835","name":"procedure_1794881232653","msg":"procedure learned"}
+{"level":20,"time":1794881232654,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"b2ee5638-fa23-4457-9794-754cab0adf88","msg":"episode stored"}
+{"level":30,"time":1794881232662,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"8cbea85b-a42c-449a-b28d-ab7729f9a3d0","msg":"Processing message"}
+{"level":20,"time":1794881233908,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881233908,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881234323,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"2c180760-5032-4bfa-874e-5a13c3b630dd","name":"procedure_1794881234322","msg":"procedure learned"}
+{"level":20,"time":1794881234323,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e4818d3e-fe8f-4e16-9404-d294585653cd","msg":"episode stored"}
+{"level":30,"time":1794881234333,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"ab5d8966-a780-4232-af90-9a0a07460082","msg":"Processing message"}
+{"level":40,"time":1794881235297,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881235298,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881235297,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881235440,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881235441,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881236948,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881236948,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881241357,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"20551bcf-e52d-48dd-b4c5-3579fe996acb","name":"procedure_1794881241357","msg":"procedure learned"}
+{"level":20,"time":1794881241358,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"5d070b1f-f0f1-437f-a727-f4dfb984c8ce","msg":"episode stored"}
+{"level":30,"time":1794881241365,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"eb7c6635-859f-4265-8f69-5902d210f7a4","msg":"Processing message"}
+{"level":40,"time":1794881242681,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881242682,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881242681,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881244059,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881244061,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881244060,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881244116,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881244117,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881246803,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"258cba44-ae2c-43b3-bfda-07a11d548cc7","name":"procedure_1794881246802","msg":"procedure learned"}
+{"level":20,"time":1794881246803,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"b164fefb-c1bf-4595-a8f6-0d4f10e040e2","msg":"episode stored"}
+{"level":30,"time":1794881246809,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"80b9747c-1fa3-4674-a9ec-6ced62564412","msg":"Processing message"}
+{"level":20,"time":1794881247300,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"e758d997-9c55-4842-87ac-8de698255b85","name":"procedure_1794881247300","msg":"procedure learned"}
+{"level":20,"time":1794881247301,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"36d088f3-cf10-4131-9eb8-4713d7f89728","msg":"episode stored"}
+{"level":30,"time":1794881247314,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"f8395cdc-0b32-41cb-9ac8-87ba3f43c4d7","msg":"Processing message"}
+{"level":40,"time":1794881247679,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881247680,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881247679,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881249505,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881249505,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881250430,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881250431,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881251026,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"4ffd51e2-90cf-4441-b12b-693b8baaba46","name":"procedure_1794881251025","msg":"procedure learned"}
+{"level":20,"time":1794881251026,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"c9ea1b6b-9f8c-4ab9-ae57-c84e38706d1d","msg":"episode stored"}
+{"level":30,"time":1794881251033,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"d99af33d-f2ea-487e-8479-e394aedd3fe5","msg":"Processing message"}
+{"level":40,"time":1794881251373,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881251374,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881251373,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8666666666666666,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881254037,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"simple","msg":"LLM perception complete"}
+{"level":20,"time":1794881254037,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881254587,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"b70f30ae-92f0-4681-8423-9e4339911a0f","name":"procedure_1794881254586","msg":"procedure learned"}
+{"level":20,"time":1794881254587,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"e39184b4-3470-4c30-adac-dd2747303ed5","msg":"episode stored"}
+{"level":30,"time":1794881254595,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","taskId":"44072777-04d5-4cbb-81e9-6bddfa3dfb4b","msg":"Processing message"}
+{"level":20,"time":1794881257908,"pid":74687,"hostname":"6c7e67c25451","name":"perception-engine","intent":"question","complexity":"medium","msg":"LLM perception complete"}
+{"level":20,"time":1794881257908,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","intent":"question","override":true,"msg":"Strategy selected"}
+{"level":20,"time":1794881258628,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881258629,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881259025,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.05,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881259025,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881261770,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"4dca4430-b218-4774-a364-b688c1ebc9a5","name":"procedure_1794881261769","msg":"procedure learned"}
+{"level":20,"time":1794881261770,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"4859c1bf-6cb7-4c23-a18f-bd1747c69622","msg":"episode stored"}
+{"level":20,"time":1794881262653,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"3da9c2a6-2a6c-49fd-bb20-20fffb8a4670","name":"procedure_1794881262652","msg":"procedure learned"}
+{"level":20,"time":1794881262654,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"030b6b25-1f1d-49ea-8415-3fdada68d9f5","msg":"episode stored"}
+{"level":40,"time":1794881263508,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881263509,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881263508,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":40,"time":1794881267426,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","msg":"Failed to parse LLM reflection, falling back to heuristic"}
+{"level":20,"time":1794881267426,"pid":74687,"hostname":"6c7e67c25451","name":"planning-engine","procedure":"procedure_1794880958700","msg":"Using known procedure"}
+{"level":20,"time":1794881267426,"pid":74687,"hostname":"6c7e67c25451","name":"reasoning-engine","strategy":"reflexion","confidence":0.8749999999999999,"steps":7,"msg":"Reasoning complete"}
+{"level":20,"time":1794881267467,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"15368f8a-acbf-450b-afda-9a67f8ff1690","name":"procedure_1794881267466","msg":"procedure learned"}
+{"level":20,"time":1794881267468,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"9a2b8e5d-1bb8-403a-a3b9-8b973198dc9b","msg":"episode stored"}
+{"level":20,"time":1794881273664,"pid":74687,"hostname":"6c7e67c25451","name":"procedural-memory","id":"013dc52a-7efa-4865-b624-edeced67c4cc","name":"procedure_1794881273664","msg":"procedure learned"}
+{"level":20,"time":1794881273665,"pid":74687,"hostname":"6c7e67c25451","name":"episodic-memory","id":"fe0eb195-37e6-4baa-a18c-fba0277de5dc","msg":"episode stored"}
+done: 80 requests, longest 27.3 s, worst event-loop lag 20 ms
+{"level":30,"time":1794881273673,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","msg":"Shutting down StemAgent"}
+{"level":30,"time":1794881273673,"pid":74687,"hostname":"6c7e67c25451","name":"mcp-manager","msg":"all MCP servers shut down"}
+{"level":30,"time":1794881273673,"pid":74687,"hostname":"6c7e67c25451","name":"memory-manager","msg":"memory manager shut down"}
+{"level":30,"time":1794881273673,"pid":74687,"hostname":"6c7e67c25451","name":"stem-agent","msg":"StemAgent shut down"}

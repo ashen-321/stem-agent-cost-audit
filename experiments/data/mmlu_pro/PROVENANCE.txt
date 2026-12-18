@@ -1,0 +1,6 @@
+test.parquet: test split of MMLU-Pro (Hugging Face dataset TIGER-Lab/MMLU-Pro), 12,032 rows, 14 categories.
+Downloaded 2026-11-16. The dataset card lists later corrections to the data (most recent: 2026-01-18), so this
+copy is identified by date and by hash.
+sha256 0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8
+sample.jsonl: 80 questions from each of the categories law, health, business + economics, computer science,
+drawn by harness/prepare_data.py with seed 20261116.

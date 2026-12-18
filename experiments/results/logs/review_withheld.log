@@ -1,0 +1,10 @@
+6 reviewer agents on ports 19300-19305; 320 questions to do
+[R5] 40/320  1.8 min
+[R5] 80/320  3.1 min
+[R5] 120/320  4.6 min
+[R5] 160/320  6.1 min
+[R5] 200/320  7.6 min
+[R5] 240/320  9.0 min
+[R5] 280/320  10.5 min
+[R5] 320/320  12.1 min
+calls 1072  errors 0  list cost of this invocation: $3.56; wall 12.1 min

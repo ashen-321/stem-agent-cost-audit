@@ -1,0 +1,2 @@
+repaired healthcare: 2 requests, skills phi_redaction_precheck(committed), literature_lookup(progenitor), drug_interaction_check(progenitor); calls 9, $0.068
+repaired ai-research: 1 requests, skills none; calls 5, $0.035

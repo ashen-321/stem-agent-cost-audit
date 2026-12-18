@@ -1,0 +1,3 @@
+claude (global.anthropic.claude-haiku-5-5): 320 outputs, usable by the phase 320, in a code fence 0
+gpt (global.openai.gpt-6.1-terra): 320 outputs, usable by the phase 320, in a code fence 0
+kimi (moonshotai.kimi-k2.5): 320 outputs, usable by the phase 1, in a code fence 9

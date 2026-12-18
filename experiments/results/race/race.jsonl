@@ -1,0 +1,4 @@
+{"ts":1794876281234,"label":"as_released","conc":1,"n":120,"own":120,"other":0,"none":0,"failed":0,"wall_s":822.099774625,"calls":361,"usd":0.054313899999999964}
+{"ts":1794876690866,"label":"as_released","conc":2,"n":120,"own":120,"other":0,"none":0,"failed":0,"wall_s":409.61731883400006,"calls":362,"usd":0.05432299999999994}
+{"ts":1794876900009,"label":"as_released","conc":4,"n":120,"own":120,"other":0,"none":0,"failed":0,"wall_s":209.11248233300006,"calls":364,"usd":0.05632839999999992}
+{"ts":1794877007628,"label":"as_released","conc":8,"n":120,"own":120,"other":0,"none":0,"failed":0,"wall_s":107.60913179100002,"calls":368,"usd":0.05730379999999991}

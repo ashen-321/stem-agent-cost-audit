@@ -1,0 +1,354 @@
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent/packages/agent-core/src/__tests__/converse-client.test.ts stem-agent-llm/packages/agent-core/src/__tests__/converse-client.test.ts
+--- stem-agent/packages/agent-core/src/__tests__/converse-client.test.ts	1969-12-31 16:00:00
++++ stem-agent-llm/packages/agent-core/src/__tests__/converse-client.test.ts	2026-11-16 16:03:52
+@@ -0,0 +1,97 @@
++import { describe, it, expect } from "vitest";
++import { BedrockConverseLLMClient } from "../llm/converse-client.js";
++import type { ConverseCallRecord, ConverseOutput } from "../llm/converse-client.js";
++
++function reply(text: string, inputTokens = 10, outputTokens = 5): ConverseOutput {
++  return { output: { message: { content: [{ text }] } }, usage: { inputTokens, outputTokens }, stopReason: "end_turn" };
++}
++
++describe("BedrockConverseLLMClient", () => {
++  it("moves system prompts into the system field and merges same-role turns", () => {
++    const { system, turns } = BedrockConverseLLMClient.toConverseMessages([
++      { role: "system", content: "S1" },
++      { role: "user", content: "U1" },
++      { role: "user", content: "U2" },
++      { role: "assistant", content: "A1" },
++    ]);
++    expect(system).toEqual([{ text: "S1" }]);
++    expect(turns).toEqual([
++      { role: "user", content: [{ text: "U1\n\nU2" }] },
++      { role: "assistant", content: [{ text: "A1" }] },
++    ]);
++  });
++
++  it("starts with a user turn even when none is given", () => {
++    const { turns } = BedrockConverseLLMClient.toConverseMessages([{ role: "assistant", content: "A1" }]);
++    expect(turns[0].role).toBe("user");
++  });
++
++  it("uses the model named in the call, else the default, and reports tokens and cost", async () => {
++    const seen: Array<Record<string, unknown>> = [];
++    const records: ConverseCallRecord[] = [];
++    const client = new BedrockConverseLLMClient({
++      defaultModel: "vendor.big",
++      pricing: { "vendor.big": { input: 2, output: 10 }, "vendor.small": { input: 1, output: 5 } },
++      onCall: (r) => records.push(r),
++      send: async (input) => { seen.push(input); return reply("ok", 1000, 100); },
++    });
++    const a = await client.chat([{ role: "user", content: "hi" }]);
++    const b = await client.chat([{ role: "user", content: "hi" }], { model: "vendor.small" });
++    expect(seen[0].modelId).toBe("vendor.big");
++    expect(seen[1].modelId).toBe("vendor.small");
++    expect(a.costUsd).toBeCloseTo((1000 * 2 + 100 * 10) / 1e6, 10);
++    expect(b.costUsd).toBeCloseTo((1000 * 1 + 100 * 5) / 1e6, 10);
++    expect(records.map((r) => r.model)).toEqual(["vendor.big", "vendor.small"]);
++  });
++
++  it("drops the temperature when a model rejects it, and remembers that", async () => {
++    const seen: Array<Record<string, unknown>> = [];
++    const client = new BedrockConverseLLMClient({
++      defaultModel: "vendor.strict",
++      send: async (input) => {
++        seen.push(input);
++        const cfg = input.inferenceConfig as Record<string, unknown>;
++        if ("temperature" in cfg) throw new Error("ValidationException: temperature is not supported for this model");
++        return reply("ok");
++      },
++    });
++    const first = await client.chat([{ role: "user", content: "hi" }], { temperature: 0.2 });
++    await client.chat([{ role: "user", content: "hi" }], { temperature: 0.2 });
++    expect(first.content).toBe("ok");
++    expect(seen.length).toBe(3); // rejected once, repeated without temperature, then sent without it straight away
++    expect("temperature" in (seen[2].inferenceConfig as Record<string, unknown>)).toBe(false);
++  });
++
++  it("retries a throttled call and gives up on other errors", async () => {
++    let calls = 0;
++    const throttled = new BedrockConverseLLMClient({
++      defaultModel: "m",
++      maxAttempts: 3,
++      send: async () => { calls += 1; if (calls < 2) throw new Error("ThrottlingException: slow down"); return reply("ok"); },
++    });
++    expect((await throttled.chat([{ role: "user", content: "hi" }])).content).toBe("ok");
++    expect(calls).toBe(2);
++
++    const records: ConverseCallRecord[] = [];
++    const broken = new BedrockConverseLLMClient({
++      defaultModel: "m",
++      onCall: (r) => records.push(r),
++      send: async () => { throw new Error("AccessDeniedException: no"); },
++    });
++    await expect(broken.chat([{ role: "user", content: "hi" }])).rejects.toThrow("AccessDenied");
++    expect(records[0].error).toContain("AccessDenied");
++  });
++
++  it("joins text blocks and ignores blocks without text", async () => {
++    const client = new BedrockConverseLLMClient({
++      defaultModel: "m",
++      send: async () => ({
++        output: { message: { content: [{}, { text: "A" }, { text: "B" }] } },
++        usage: { inputTokens: 1, outputTokens: 1, cacheReadInputTokens: 7 },
++      }),
++    });
++    const res = await client.chat([{ role: "user", content: "hi" }]);
++    expect(res.content).toBe("AB");
++    expect(res.inputTokens).toBe(8); // cache reads are counted as input
++  });
++});
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent/packages/agent-core/src/index.ts stem-agent-llm/packages/agent-core/src/index.ts
+--- stem-agent/packages/agent-core/src/index.ts	2026-11-16 15:55:02
++++ stem-agent-llm/packages/agent-core/src/index.ts	2026-11-16 16:03:26
+@@ -8,6 +8,7 @@
+ export { PlanningEngine } from "./planning/index.js";
+ export { ExecutionEngine } from "./execution/index.js";
+ export type { ILLMClient } from "./llm/index.js";
+-export { AnthropicLLMClient, NoOpLLMClient, CostGuardrail } from "./llm/index.js";
++export { AnthropicLLMClient, NoOpLLMClient, CostGuardrail, BedrockConverseLLMClient } from "./llm/index.js";
++export type { ConverseClientOptions, ConverseCallRecord, PriceTable } from "./llm/index.js";
+ export { SkillManager, InMemorySkillRegistry } from "./skills/index.js";
+ export type { SkillPluginInput } from "./skills/index.js";
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent/packages/agent-core/src/llm/converse-client.ts stem-agent-llm/packages/agent-core/src/llm/converse-client.ts
+--- stem-agent/packages/agent-core/src/llm/converse-client.ts	1969-12-31 16:00:00
++++ stem-agent-llm/packages/agent-core/src/llm/converse-client.ts	2026-11-16 16:03:11
+@@ -0,0 +1,171 @@
++import type { ChatMessage, ChatOptions, ChatResult, ILLMClient } from "./client.js";
++
++/** Price per 1M tokens, keyed by a substring of the model identifier. */
++export type PriceTable = Record<string, { input: number; output: number }>;
++
++/** One record per LLM call, handed to `onCall` (for cost and latency accounting). */
++export interface ConverseCallRecord {
++  model: string;
++  inputTokens: number;
++  outputTokens: number;
++  cacheReadTokens: number;
++  latencyMs: number;
++  costUsd: number;
++  attempts: number;
++  temperatureSent: boolean;
++  stopReason?: string;
++  error?: string;
++}
++
++/** The part of a Converse response that this client reads. */
++export interface ConverseOutput {
++  output?: { message?: { content?: Array<{ text?: string }> } };
++  usage?: { inputTokens?: number; outputTokens?: number; cacheReadInputTokens?: number };
++  stopReason?: string;
++}
++
++export interface ConverseClientOptions {
++  /** Model used when a call does not name one. */
++  defaultModel: string;
++  /** Region of the Bedrock runtime endpoint (default: AWS_REGION or us-east-1). */
++  region?: string;
++  /** Output-token limit when a call does not set one. */
++  maxTokens?: number;
++  /** Prices for cost accounting; unknown models cost 0. */
++  pricing?: PriceTable;
++  /** Attempts per call on throttling or transient errors (default 6). */
++  maxAttempts?: number;
++  /** Models known to reject a temperature setting (matched by substring). */
++  noTemperature?: string[];
++  /** Called once per call, successful or not. */
++  onCall?: (record: ConverseCallRecord) => void;
++  /** Transport override for tests: receives the Converse input and returns the Converse output. */
++  send?: (input: Record<string, unknown>) => Promise<ConverseOutput>;
++}
++
++const TRANSIENT = /Throttling|TooManyRequests|ServiceUnavailable|ModelNotReady|InternalServer|ModelTimeout|ECONNRESET|ETIMEDOUT|socket hang up/i;
++
++/**
++ * Provider-neutral LLM client on the Bedrock Converse API.
++ *
++ * Converse has one request shape for every model family, so the same client
++ * serves models from different vendors. Two differences between vendors are
++ * handled here: system prompts go into the separate `system` field, and a
++ * model that rejects a temperature setting is called again without one (and
++ * remembered).
++ */
++export class BedrockConverseLLMClient implements ILLMClient {
++  private readonly opts: ConverseClientOptions;
++  private readonly noTemperature: Set<string>;
++  private transport: ((input: Record<string, unknown>) => Promise<ConverseOutput>) | null;
++
++  constructor(opts: ConverseClientOptions) {
++    this.opts = opts;
++    this.noTemperature = new Set(opts.noTemperature ?? []);
++    this.transport = opts.send ?? null;
++  }
++
++  private async getTransport(): Promise<(input: Record<string, unknown>) => Promise<ConverseOutput>> {
++    if (this.transport) return this.transport;
++    // eslint-disable-next-line @typescript-eslint/no-explicit-any
++    const mod = await import("@aws-sdk/client-bedrock-runtime" as any);
++    const client = new mod.BedrockRuntimeClient({
++      region: this.opts.region ?? process.env.AWS_REGION ?? "us-east-1",
++      maxAttempts: 1,
++    });
++    this.transport = (input) => client.send(new mod.ConverseCommand(input)) as Promise<ConverseOutput>;
++    return this.transport;
++  }
++
++  private rejectsTemperature(model: string): boolean {
++    for (const key of this.noTemperature) {
++      if (model.includes(key)) return true;
++    }
++    return false;
++  }
++
++  private price(model: string, inputTokens: number, outputTokens: number): number {
++    const table = this.opts.pricing ?? {};
++    const key = Object.keys(table)
++      .filter((k) => model.includes(k))
++      .sort((a, b) => b.length - a.length)[0];
++    if (!key) return 0;
++    return (inputTokens * table[key].input + outputTokens * table[key].output) / 1_000_000;
++  }
++
++  /** Converse wants the system prompt apart and user/assistant turns that alternate. */
++  static toConverseMessages(messages: ChatMessage[]): {
++    system: Array<{ text: string }>;
++    turns: Array<{ role: "user" | "assistant"; content: Array<{ text: string }> }>;
++  } {
++    const system = messages.filter((m) => m.role === "system").map((m) => ({ text: m.content }));
++    const turns: Array<{ role: "user" | "assistant"; content: Array<{ text: string }> }> = [];
++    for (const m of messages) {
++      if (m.role === "system") continue;
++      const last = turns[turns.length - 1];
++      if (last && last.role === m.role) {
++        last.content[0].text += "\n\n" + m.content;
++      } else {
++        turns.push({ role: m.role, content: [{ text: m.content }] });
++      }
++    }
++    if (turns.length === 0 || turns[0].role !== "user") {
++      turns.unshift({ role: "user", content: [{ text: "(no user message)" }] });
++    }
++    return { system, turns };
++  }
++
++  async chat(messages: ChatMessage[], opts?: ChatOptions): Promise<ChatResult> {
++    const send = await this.getTransport();
++    const model = opts?.model ?? this.opts.defaultModel;
++    const { system, turns } = BedrockConverseLLMClient.toConverseMessages(messages);
++    const maxAttempts = this.opts.maxAttempts ?? 6;
++    const started = Date.now();
++    let attempts = 0;
++    let sendTemperature = opts?.temperature !== undefined && !this.rejectsTemperature(model);
++
++    for (;;) {
++      attempts += 1;
++      const inferenceConfig: Record<string, unknown> = { maxTokens: opts?.maxTokens ?? this.opts.maxTokens ?? 4096 };
++      if (sendTemperature) inferenceConfig.temperature = opts!.temperature;
++      const input: Record<string, unknown> = { modelId: model, messages: turns, inferenceConfig };
++      if (system.length > 0) input.system = system;
++
++      try {
++        const res = await send(input);
++        const content = (res.output?.message?.content ?? [])
++          .map((b) => b.text ?? "")
++          .join("")
++          .trim();
++        const inputTokens = res.usage?.inputTokens ?? 0;
++        const outputTokens = res.usage?.outputTokens ?? 0;
++        const cacheReadTokens = res.usage?.cacheReadInputTokens ?? 0;
++        // Cache reads are billed here at the input rate, which is an upper bound.
++        const costUsd = this.price(model, inputTokens + cacheReadTokens, outputTokens);
++        this.opts.onCall?.({
++          model, inputTokens, outputTokens, cacheReadTokens, costUsd, attempts,
++          latencyMs: Date.now() - started, temperatureSent: sendTemperature, stopReason: res.stopReason,
++        });
++        return { content, inputTokens: inputTokens + cacheReadTokens, outputTokens, model, costUsd };
++      } catch (err) {
++        const message = err instanceof Error ? `${err.name}: ${err.message}` : String(err);
++        if (sendTemperature && /temperature/i.test(message)) {
++          // This model does not take a temperature: remember it and call again without one.
++          this.noTemperature.add(model);
++          sendTemperature = false;
++          continue;
++        }
++        if (attempts < maxAttempts && TRANSIENT.test(message)) {
++          const backoff = Math.min(30_000, 500 * 2 ** (attempts - 1)) * (0.5 + Math.random());
++          await new Promise((resolve) => setTimeout(resolve, backoff));
++          continue;
++        }
++        this.opts.onCall?.({
++          model, inputTokens: 0, outputTokens: 0, cacheReadTokens: 0, costUsd: 0, attempts,
++          latencyMs: Date.now() - started, temperatureSent: sendTemperature, error: message.slice(0, 300),
++        });
++        throw err;
++      }
++    }
++  }
++}
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent/packages/agent-core/src/llm/index.ts stem-agent-llm/packages/agent-core/src/llm/index.ts
+--- stem-agent/packages/agent-core/src/llm/index.ts	2026-11-16 15:55:02
++++ stem-agent-llm/packages/agent-core/src/llm/index.ts	2026-11-16 16:03:26
+@@ -1,3 +1,5 @@
+ export type { ILLMClient, ChatMessage, ChatOptions, ChatResult } from "./client.js";
+ export { AnthropicLLMClient, NoOpLLMClient } from "./client.js";
+ export { CostGuardrail } from "./cost-guardrail.js";
++export { BedrockConverseLLMClient } from "./converse-client.js";
++export type { ConverseClientOptions, ConverseCallRecord, PriceTable } from "./converse-client.js";
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo -x .vite stem-agent/packages/agent-core/src/orchestrator.ts stem-agent-llm/packages/agent-core/src/orchestrator.ts
+--- stem-agent/packages/agent-core/src/orchestrator.ts	2026-11-16 15:55:02
++++ stem-agent-llm/packages/agent-core/src/orchestrator.ts	2026-11-16 16:03:52
+@@ -26,7 +26,7 @@
+ import { ExecutionEngine } from "./execution/index.js";
+ import type { Principal } from "@stem-agent/shared";
+ import type { ILLMClient } from "./llm/index.js";
+-import { AnthropicLLMClient, NoOpLLMClient, CostGuardrail } from "./llm/index.js";
++import { AnthropicLLMClient, BedrockConverseLLMClient, NoOpLLMClient, CostGuardrail } from "./llm/index.js";
+ import { SkillManager, InMemorySkillRegistry } from "./skills/index.js";
+ import { UtilityTracker } from "@stem-agent/memory-system";
+ 
+@@ -72,6 +72,7 @@
+     mcpManager: IMCPManager,
+     memoryManager: IMemoryManager,
+     persona?: DomainPersona,
++    llmClientOverride?: ILLMClient,
+   ) {
+     this.config = config;
+     this.mcp = mcpManager;
+@@ -95,7 +96,11 @@
+           ? !!process.env.ANTHROPIC_API_KEY
+           : false;
+ 
+-    if (hasCredentials) {
++    if (llmClientOverride) {
++      llmClient = llmClientOverride;
++    } else if (llmConfig.provider === "bedrock_converse") {
++      llmClient = new BedrockConverseLLMClient({ defaultModel: llmConfig.default, maxTokens: llmConfig.maxTokens });
++    } else if (hasCredentials) {
+       llmClient = new AnthropicLLMClient(llmConfig);
+     } else {
+       llmClient = new NoOpLLMClient();
+diff -ruN -x node_modules -x dist -x *.tsbuildinfo stem-agent/shared/src/types/config.ts stem-agent-llm/shared/src/types/config.ts
+--- stem-agent/shared/src/types/config.ts	2026-11-16 15:55:02
++++ stem-agent-llm/shared/src/types/config.ts	2026-11-16 16:03:26
+@@ -21,7 +21,7 @@
+ // ---------------------------------------------------------------------------
+ 
+ export const LLMConfigSchema = z.object({
+-  provider: z.enum(["amazon_bedrock", "anthropic", "openai"])
++  provider: z.enum(["amazon_bedrock", "anthropic", "openai", "bedrock_converse"])
+     .default(env("LLM_PROVIDER", "amazon_bedrock") as "amazon_bedrock"),
+   models: z.object({
+     perception: z.string().default(env("LLM_MODEL_PERCEPTION", "us.anthropic.claude-haiku-4-5-20250929-v1")),
+diff -ruN stem-agent/domains/legal/persona.json stem-agent-llm/domains/legal/persona.json
+--- stem-agent/domains/legal/persona.json	2026-11-16 15:55:02
++++ stem-agent-llm/domains/legal/persona.json	2026-11-16 16:18:27
+@@ -12,7 +12,7 @@
+     "unauthorized practice of law",
+     "litigation strategy recommendations"
+   ],
+-  "preferredStrategy": "cot",
++  "preferredStrategy": "chain_of_thought",
+   "defaultBehavior": {
+     "reasoningDepth": 6,
+     "confidenceThreshold": 0.8,

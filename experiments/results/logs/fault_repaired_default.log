@@ -1,0 +1,20 @@
+repaired_default ok rep 0 done
+repaired_default ok rep 1 done
+repaired_default ok rep 2 done
+repaired_default down rep 0 done
+repaired_default down rep 1 done
+repaired_default down rep 2 done
+repaired_default http500 rep 0 done
+repaired_default http500 rep 1 done
+repaired_default http500 rep 2 done
+repaired_default rpc_error rep 0 done
+repaired_default rpc_error rep 1 done
+repaired_default rpc_error rep 2 done
+repaired_default slow rep 0 done
+repaired_default slow rep 1 done
+repaired_default slow rep 2 done
+repaired_default stall rep 0 done
+repaired_default stall rep 1 done
+repaired_default delegation with real agents: card skills 0,0, tasks per agent 3,0
+repaired_default stall rep 0 done
+repaired_default delegation with real agents: card skills 0,0, tasks per agent 3,0
